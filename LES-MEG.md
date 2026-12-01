@@ -41,31 +41,11 @@ Mac:    ~/Library/CloudStorage/Dropbox/Nittedal Teater/NT Produksjoner/Reisen ti
 PC:     C:\Users\<bruker>\Dropbox\Nittedal Teater\NT Produksjoner\Reisen til Julestjernen\09 Program
 ```
 
-## Legge ut på Vercel
+## Publisering
 
-Trenger Node installert (nodejs.org). Første gang på hver maskin:
+Sida ligg på https://julestjernen.vercel.app
 
-```bash
-npx vercel login
-```
-
-Publisere (kjøres inne i 09 Program-mappa):
-
-```bash
-npx vercel --prod
-```
-
-Første gang spør den om prosjektnavn. Velg `julestjernen` om det er ledig, da blir adressa `julestjernen.vercel.app`. Etter det kan du publisere fra kva maskin som helst, mappa `.vercel` husker prosjektet og synker via Dropbox.
-
-## QR-koden
-
-Lag den først når adressa er bestemt, og ikkje bytt adresse etter at QR-en er trykt.
-
-```bash
-bash lag-qr.sh https://julestjernen.vercel.app
-```
-
-Bruk `qr/qr-program.svg` til trykk og `qr/qr-program.png` til skjerm og SoMe.
+Repoet er HowdyPartnr/julestjernen-program på GitHub, kopla til Vercel-prosjektet `julestjernen`. Alt som blir pusha til `main` går ut automatisk. QR-koden ligg i `qr/` og peikar til adressa over, så den kan trykkast no.
 
 ## Sjekkliste før premiere
 
