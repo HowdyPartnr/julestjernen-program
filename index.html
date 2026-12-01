@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reisen til Julestjernen 2026: Program</title>
-<meta name="description" content="Digitalt program for Reisen til Julestjernen 2026. Nittedal Teater og Teatersmia, Kulturverket Flammen 19. og 20. desember.">
+<meta name="description" content="Digitalt program for Reisen til Julestjernen 2026. Nittedal Teater, Kulturverket Flammen 19. og 20. desember.">
 <meta name="theme-color" content="#0b1026">
 <meta property="og:title" content="Reisen til Julestjernen 2026: Program">
-<meta property="og:description" content="Nittedal Teater og Teatersmia. Kulturverket Flammen 19. og 20. desember 2026.">
+<meta property="og:description" content="Nittedal Teater. Kulturverket Flammen 19. og 20. desember 2026.">
 <meta property="og:image" content="bilder/plakat.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -300,7 +300,7 @@
     const alle = [
       ...alleGrupper.flatMap(g => g.liste.map(x => ({ navn: x.navn, hvor: x.rolle || g.gruppe, mal: g.id }))),
     ];
-    const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     sok.addEventListener("input", () => {
       const q = norm(sok.value.trim());
       const ut = $("#treff");
