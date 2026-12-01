@@ -22,12 +22,12 @@ Digitalt program som publikum åpner på mobilen via QR-kode. Hostes på Vercel.
 ```
 
 Filnavnene som står i data.js må matche filene i bilder/. Små bokstaver, ingen æ, ø, å eller mellomrom.
-Mangler et bilde, viser sida ei stjerne. Mangler en logo, står sponsornavnet som tekst. Ingenting går i stykker.
+Mangler et bilde, står det "Bilde kommer". Mangler en logo, står sponsornavnet som tekst. Ingenting går i stykker.
 
 ## Slik jobber du
 
 1. Åpne mappa i VS Code (eller TextEdit/gedit, alt går).
-2. Rett i `data.js`. Alle medvirkende vises som grupper: Skuespillerne, Teatersmia (med undergruppene) og DGT. Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå over navnet.
+2. Rett i `data.js`. Alle medvirkende vises som grupper: Skuespillerne, Teatersmia (med undergruppene) og DGT. Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå foran navnet.
 3. Dobbeltklikk `index.html` for å se resultatet i nettleseren. Oppdater sida etter hver endring.
 4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `./krymp-bilder.sh` før du publiserer første gang (plakaten er 7 MB og hovedlogoen 11 MB nå), så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
 

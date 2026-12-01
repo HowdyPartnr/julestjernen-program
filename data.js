@@ -2,7 +2,7 @@
 //  REISEN TIL JULESTJERNEN 2026: ALT INNHOLD I PROGRAMMET
 //  Rett tekst her. index.html treng du ikkje røre.
 //  Bilder: legg fila i rett mappe under bilder/ og skriv filnavnet her.
-//  Manglar eit bilde, viser sida ei stjerne i staden. Ingenting krasjer.
+//  Manglar eit bilde, står det "Bilde kommer". Ingenting krasjer.
 // =====================================================================
 
 const PROGRAM = {
@@ -54,7 +54,7 @@ const PROGRAM = {
   // grupper:  gruppe = navn på gruppa, spiller = kva de er i stykket,
   //           bilder = filnavn i bilder/grupper/ (fleire går fint),
   //           navn   = lim inn mellom ` `, éin per linje.
-  //           Skriv "Rolle: Navn" på linja, så vises rollen i gull over navnet.
+  //           Skriv "Rolle: Navn" på linja, så står rollen til venstre og navnet til høgre.
   medvirkende: [
     {
       del: "Skuespillerne",
