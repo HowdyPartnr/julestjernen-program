@@ -118,6 +118,17 @@ const PROGRAM = {
     },
   ],
 
+  // ---------- Praktisk ----------
+  praktisk: [
+    ["Forestillinger", "Lørdag 19. og søndag 20. desember, kl. 13:00 og 17:00 begge dager"],
+    ["De minste", "Barn under 3 år på fanget kommer gratis inn"],
+    ["Teleslynge", "Sterkest på rad 3 til 6, sete 4 til 22"],
+    ["Rullestol", "Fire plasser på første rad og to på galleriet"],
+    ["Ledsager", "Ledsagerbevis godtas, ledsagerbilletten er gratis"],
+    // ["Pause", ""],
+    // ["Kiosk", ""],
+  ],
+
   // ---------- Bak scenen ----------
   // Sjekk at alt stemmer før premiere. Fjern // foran linjene du fyller ut.
   crew: [
@@ -154,7 +165,7 @@ const PROGRAM = {
       { navn: "SpareBankstiftelsen Jevnaker Lunner Nittedal", logo: "sparebankstiftelsen.png" },
     ]},
     { niva: "Sponsorer", liste: [
-      { navn: "Brannsystemer", logo: "brannsystemer.jpg" },
+      { navn: "Brannsystemer", logo: "brannsystemer.png" },
       { navn: "Alpha Elektro", logo: "AE-BIL.png" },
     ]},
     { niva: "Julevenner", liste: [
@@ -175,10 +186,14 @@ const PROGRAM = {
     ]},
   ],
 
+  fasteSponsorer: "Nokab AS · SpareBank 1 Ringerike Hadeland · Copycat Lillestrøm AS · Andvord AS · Solregn AS · Askepott Catering AS · Ni Hao · Gnisten · Nittedal Indoor Golf AS · Nittedal Renseri AS",
+  medlemAv: "Norske Kulturarrangører · Fundraising Norge · Akershus Teaterråd · Nittedal Kulturråd · Norske Historiske Spel · Nittedal Næringsforening · Historielaget · Kruttverkets venner · Nittedal Bygdetun · NATF · Dissimilis",
+
   takk: "Takk til Kulturverket Flammen og til alle foreldre og frivillige som har sydd, bygd, kjørt, bakt og heiet. Uten dere blir det ingen jul på scenen.",
 
   om: {
-    tittel: "Om Nittedal Teater",
+    tittel: "Nittedal Teater",
+    slagord: "Kortreist kultur og gode opplevelser",
     tekst: "Nittedal Teater lager teater for og med folk i Nittedal, med egen teaterskole for barn, ungdom og voksne. Har du lyst til å være med neste gang?",
     lenke: "https://www.nittedalteater.no",
     lenketekst: "nittedalteater.no",

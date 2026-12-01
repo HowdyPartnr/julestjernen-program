@@ -102,6 +102,12 @@
   .niva.stor .logo{width:100%}
   .niva.stor .logo img{max-height:90px}
   .niva.stor .logo span{font-size:24px}
+  .praktisk{margin:0}
+  .praktisk dt{font-style:italic;margin-top:12px}
+  .praktisk dd{margin:0}
+  .faste{text-align:center;margin-top:34px}
+  .faste h3{font-style:italic;font-size:21px;margin-bottom:6px}
+  .faste p{margin:0;font-size:17px;line-height:1.6}
   .takk{text-align:center;font-style:italic;font-size:21px;margin:18px auto 0;max-width:560px}
 
   footer{background:var(--natt);color:#e9edf7;text-align:center;padding:44px 16px calc(44px + env(safe-area-inset-bottom));margin-top:56px}
@@ -208,6 +214,10 @@
       </article>`;
     }).join("")}`));
 
+  if (P.praktisk?.length) legg("praktisk", "Praktisk", `
+    <h2>Praktisk</h2>
+    <dl class="praktisk">${P.praktisk.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`);
+
   if (P.crew?.length) legg("crew", "Bak scenen", `<h2>Bak scenen</h2>${prikkliste(P.crew)}`);
 
   if (P.galleri?.length) legg("galleri", "Bilder", `
@@ -220,7 +230,9 @@
       <div class="logoer">${n.liste.map(s => `<div class="logo">${s.logo
         ? `<img src="bilder/sponsorer/${esc(s.logo)}" alt="${esc(s.navn)}" loading="lazy" onerror="this.outerHTML='<span>${esc(s.navn).replace(/'/g,"&#39;")}</span>'">`
         : `<span>${esc(s.navn)}</span>`}</div>`).join("")}</div></div>`).join("")}
-    ${P.takk ? `<p class="takk">${esc(P.takk)}</p>` : ""}`);
+    ${P.takk ? `<p class="takk">${esc(P.takk)}</p>` : ""}
+    ${P.fasteSponsorer ? `<div class="faste"><h3>Våre faste sponsorer og samarbeidspartnere</h3><p>${esc(P.fasteSponsorer)}</p></div>` : ""}
+    ${P.medlemAv ? `<div class="faste"><h3>Nittedal Teater er medlem av</h3><p>${esc(P.medlemAv)}</p></div>` : ""}`);
 
   $("#innhold").innerHTML = seksjoner.map(s => `<section id="${s.id}">${s.html}</section>`).join("");
   $("#meny").innerHTML =
@@ -230,6 +242,7 @@
   if (P.om) $("#fot").innerHTML = `
     ${P.ntLogo ? `<img src="${esc(P.ntLogo)}" alt="Nittedal Teater" onerror="this.remove()">` : ""}
     <h3>${esc(P.om.tittel)}</h3>
+    ${P.om.slagord ? `<p style="font-style:italic;margin-top:-2px">${esc(P.om.slagord)}</p>` : ""}
     <p>${esc(P.om.tekst)}</p>
     ${P.om.lenke ? `<a href="${esc(P.om.lenke)}">${esc(P.om.lenketekst || P.om.lenke)}</a>` : ""}`;
 
