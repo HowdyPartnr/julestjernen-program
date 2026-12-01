@@ -9,7 +9,10 @@ Digitalt program som publikum åpner på mobilen via QR-kode. Hostes på Vercel.
 ├── index.html        Selve sida. Trenger du ikkje røre.
 ├── data.js           ALT innhold: tekst, grupper, navn og roller, crew, sponsorer
 ├── bilder/
-│   ├── plakat.jpg    Forsidebildet
+│   ├── plakat.jpg    Toppbildet (kopi av RTJ_plakat_1_minst.jpg)
+│   ├── logo-kvit.png Hvit logo i menyen
+│   ├── logo.png      Hovedlogoen (ikkje i bruk på sida enno)
+│   ├── nt-logo.png   Narren nederst på sida
 │   ├── grupper/      Alle gruppebildene (skuespillerne.jpg, barnesmia1.jpg, dgt.jpg osv.)
 │   ├── sponsorer/    Logoer, PNG med gjennomsiktig bakgrunn
 │   └── galleri/      Prøvebilder, valgfritt
@@ -26,7 +29,7 @@ Mangler et bilde, viser sida ei stjerne. Mangler en logo, står sponsornavnet so
 1. Åpne mappa i VS Code (eller TextEdit/gedit, alt går).
 2. Rett i `data.js`. Alle medvirkende vises som grupper: Skuespillerne, Teatersmia (med undergruppene) og DGT. Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå over navnet.
 3. Dobbeltklikk `index.html` for å se resultatet i nettleseren. Oppdater sida etter hver endring.
-4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `./krymp-bilder.sh` etterpå, så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
+4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `./krymp-bilder.sh` før du publiserer første gang (plakaten er 7 MB og hovedlogoen 11 MB nå), så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
 
 Ikkje ha `data.js` åpen på to maskiner samtidig, da lager Dropbox conflicted copy.
 

@@ -10,7 +10,10 @@ const PROGRAM = {
   tittel: "Reisen til Julestjernen",
   aar: "2026",
   avsender: "Nittedal Teater",
-  plakat: "bilder/plakat.jpg",            // forsidebilde (plakaten), valgfritt
+  slagord: "Julens vakreste eventyr",
+  plakat: "bilder/plakat.jpg",            // toppbildet
+  logoKvit: "bilder/logo-kvit.png",       // hvit logo i menyen
+  ntLogo: "bilder/nt-logo.png",           // narren nederst
 
   forestillinger: [
     "Lørdag 19. desember kl. 13:00",
@@ -22,9 +25,10 @@ const PROGRAM = {
   varighet: "",                           // t.d. "Ca. 1 t 45 min med pause"
 
   opphav: [
-    ["Tekst", "Sverre Brandt"],
+    ["Av", "Sverre Brandt"],
     ["Musikk", "Johan Halvorsen"],
     ["Bearbeidet av", "Per Christian Revholt"],
+    ["Regi", "Lene Hagen"],
   ],
 
   // ---------- Velkommen ----------
@@ -117,13 +121,12 @@ const PROGRAM = {
   // ---------- Bak scenen ----------
   // Sjekk at alt stemmer før premiere. Fjern // foran linjene du fyller ut.
   crew: [
-    ["Kunstnerisk og daglig leder", "Lene Hagen"],
+    ["Regi", "Lene Hagen"],
     ["Prosjektkoordinator", "Lasse Friborg"],
     ["Assisterende produksjonsleder", "Aleksandra Ingebretsen"],
     ["Koordinator Teatersmia", "Johanne Setså"],
     ["Markedsføring, plakat og program", "Håvard Hestetun"],
     ["PR", "Morten Hansen"],
-    // ["Regi", ""],
     // ["Musikalsk ansvarlig", ""],
     // ["Koreografi", ""],
     // ["Lys", ""],
@@ -148,7 +151,7 @@ const PROGRAM = {
       { navn: "SpareBank 1 Ringerike Hadeland", logo: "sparebank1.png" },
     ]},
     { niva: "Hovedsponsorer", liste: [
-      { navn: "Brannsystemer", logo: "Brannsystemer_logo.png" },
+      { navn: "Brannsystemer", logo: "brannsystemer.jpg" },
       { navn: "Alpha Elektro", logo: "AE-BIL.png" },
     ]},
     { niva: "Julevenner", liste: [
