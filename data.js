@@ -147,10 +147,13 @@ const PROGRAM = {
   // logo: filnavn i bilder/sponsorer/ (PNG med gjennomsiktig bakgrunn).
   // Tom logo eller manglande fil = navnet kjem som tekst.
   sponsorer: [
-    { niva: "Sølvsponsor", stor: true, liste: [
-      { navn: "SpareBank 1 Ringerike Hadeland", logo: "sparebank1.png" },
+    { niva: "Hovedsamarbeidspartner", stor: true, liste: [
+      { navn: "SpareBank 1 Ringerike Hadeland", logo: "sparebank1-rh.png" },
     ]},
-    { niva: "Hovedsponsorer", liste: [
+    { niva: "Med støtte fra", liste: [
+      { navn: "SpareBankstiftelsen Jevnaker Lunner Nittedal", logo: "sparebankstiftelsen.png" },
+    ]},
+    { niva: "Sponsorer", liste: [
       { navn: "Brannsystemer", logo: "brannsystemer.jpg" },
       { navn: "Alpha Elektro", logo: "AE-BIL.png" },
     ]},
