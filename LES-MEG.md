@@ -29,7 +29,7 @@ Mangler et bilde, står det "Bilde kommer". Mangler en logo, står sponsornavnet
 1. Åpne mappa i VS Code (eller TextEdit/gedit, alt går).
 2. Rett i `data.js`. Alle medvirkende vises som grupper: Skuespillerne, Teatersmia (med undergruppene) og DGT. Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå foran navnet.
 3. Dobbeltklikk `index.html` for å se resultatet i nettleseren. Oppdater sida etter hver endring.
-4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `./krymp-bilder.sh` før du publiserer første gang (plakaten er 7 MB og hovedlogoen 11 MB nå), så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
+4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `bash krymp-bilder.sh` før du publiserer første gang (plakaten er 7 MB og hovedlogoen 11 MB nå), så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
 
 Ikkje ha `data.js` åpen på to maskiner samtidig, da lager Dropbox conflicted copy.
 
@@ -62,7 +62,7 @@ Første gang spør den om prosjektnavn. Velg `julestjernen` om det er ledig, da 
 Lag den først når adressa er bestemt, og ikkje bytt adresse etter at QR-en er trykt.
 
 ```bash
-./lag-qr.sh https://julestjernen.vercel.app
+bash lag-qr.sh https://julestjernen.vercel.app
 ```
 
 Bruk `qr/qr-program.svg` til trykk og `qr/qr-program.png` til skjerm og SoMe.
