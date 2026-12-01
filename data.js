@@ -10,7 +10,6 @@ const PROGRAM = {
   tittel: "Reisen til Julestjernen",
   aar: "2026",
   avsender: "Nittedal Teater",
-  slagord: "Julens vakreste eventyr",
   plakat: "bilder/plakat.jpg",            // toppbildet
   logoKvit: "bilder/logo-kvit.png",       // hvit logo i menyen
   ntLogo: "bilder/nt-logo.png",           // narren nederst
