@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reisen til Julestjernen 2026 – Program</title>
+<meta name="description" content="Digitalt program for Reisen til Julestjernen 2026. Nittedal Teater og Teatersmia, Kulturverket Flammen 19. og 20. desember.">
+<meta name="theme-color" content="#0b1026">
+<meta property="og:title" content="Reisen til Julestjernen 2026 – Program">
+<meta property="og:description" content="Nittedal Teater og Teatersmia. Kulturverket Flammen 19. og 20. desember 2026.">
+<meta property="og:image" content="bilder/plakat.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --natt:#0b1026; --natt2:#141b3d; --kort:#18214a; --linje:rgba(232,195,106,.22);
+    --gull:#e8c36a; --gull2:#f6e2a8; --rod:#b3283a; --tekst:#f3eee2; --dempa:#b9b6c9;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--natt);color:var(--tekst);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:var(--gull2)}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+  .wrap{max-width:860px;margin:0 auto;padding:0 16px}
+
+  /* stjernehimmel */
+  .himmel{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.7;
+    background-image:
+      radial-gradient(1px 1px at 12% 18%,#fff 50%,transparent 51%),
+      radial-gradient(1px 1px at 72% 8%,#fff 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 40% 30%,#fde9b0 50%,transparent 51%),
+      radial-gradient(1px 1px at 88% 40%,#fff 50%,transparent 51%),
+      radial-gradient(1px 1px at 22% 62%,#fff 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 60% 74%,#fde9b0 50%,transparent 51%),
+      radial-gradient(1px 1px at 5% 88%,#fff 50%,transparent 51%),
+      radial-gradient(1px 1px at 93% 92%,#fff 50%,transparent 51%),
+      radial-gradient(1px 1px at 50% 55%,#fff 50%,transparent 51%);
+    background-size:420px 520px}
+  main,header,nav,footer{position:relative;z-index:1}
+
+  /* forside */
+  .hero{text-align:center;padding:48px 0 32px;background:radial-gradient(ellipse at 50% 0%,rgba(232,195,106,.18),transparent 60%)}
+  .hero .stjerne{font-size:44px;filter:drop-shadow(0 0 18px rgba(246,226,168,.8));animation:glimt 4s ease-in-out infinite}
+  @keyframes glimt{50%{transform:scale(1.08) rotate(6deg)}}
+  .hero .liten{letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--gull);font-weight:700;margin-top:10px}
+  .hero h1{font-size:clamp(40px,11vw,76px);font-weight:800;color:var(--gull2);margin:8px 0 4px;text-shadow:0 2px 30px rgba(232,195,106,.35)}
+  .hero .aar{font-family:Fraunces,serif;font-size:22px;color:var(--gull)}
+  .plakat{margin:28px auto 0;max-width:420px;border-radius:var(--r);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);border:1px solid var(--linje)}
+  .info{margin:28px auto 0;max-width:460px;display:grid;gap:6px;font-size:15px;color:var(--dempa)}
+  .info strong{color:var(--tekst)}
+  .opphav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin-top:18px;font-size:14px;color:var(--dempa)}
+  .opphav b{color:var(--gull);font-weight:600}
+
+  /* meny */
+  nav{position:sticky;top:0;background:rgba(11,16,38,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linje);z-index:10}
+  nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{flex:none;text-decoration:none;color:var(--tekst);font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;border:1px solid var(--linje);white-space:nowrap}
+  nav a.aktiv{background:var(--gull);color:var(--natt);border-color:var(--gull)}
+
+  section{padding:44px 0 8px;scroll-margin-top:56px}
+  section h2{font-size:clamp(28px,7vw,40px);color:var(--gull2);margin-bottom:6px}
+  .strek{width:56px;height:3px;background:linear-gradient(90deg,var(--gull),transparent);margin:10px 0 22px;border-radius:2px}
+  .tekst p{margin:0 0 14px}
+  .signatur{font-family:Fraunces,serif;font-style:italic;color:var(--gull)}
+
+  /* roller */
+  .roller{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(min-width:600px){.roller{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:800px){.roller{grid-template-columns:repeat(4,1fr)}}
+  .rolle{background:var(--kort);border:1px solid var(--linje);border-radius:var(--r);overflow:hidden}
+  .rolle .foto{aspect-ratio:4/5;background:linear-gradient(160deg,#1e2858,#10163a);display:grid;place-items:center;overflow:hidden}
+  .rolle .foto img{width:100%;height:100%;object-fit:cover}
+  .rolle .tom{font-size:40px;opacity:.5}
+  .rolle .txt{padding:10px 12px 14px}
+  .rolle .r{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--gull);font-weight:700;line-height:1.3}
+  .rolle .n{font-family:Fraunces,serif;font-size:17px;margin-top:4px;line-height:1.25}
+
+  /* søk */
+  .sok{position:relative;margin:0 0 26px}
+  .sok input{width:100%;font:inherit;font-size:16px;padding:13px 16px 13px 44px;border-radius:99px;border:1px solid var(--linje);background:var(--natt2);color:var(--tekst);outline:none}
+  .sok input:focus{border-color:var(--gull)}
+  .sok::before{content:"🔍";position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:15px;opacity:.8}
+  .treff{display:grid;gap:6px;margin-top:10px}
+  .treff button{all:unset;cursor:pointer;background:var(--kort);border:1px solid var(--linje);border-radius:10px;padding:9px 14px;font-size:15px}
+  .treff button span{color:var(--gull);font-size:13px;margin-left:6px}
+  .treff .ingen{color:var(--dempa);font-size:14px;padding:4px 6px}
+
+  /* grupper */
+  .gruppe{background:var(--kort);border:1px solid var(--linje);border-radius:var(--r);overflow:hidden;margin-bottom:22px;scroll-margin-top:64px}
+  .gruppe.glod{box-shadow:0 0 0 2px var(--gull),0 0 40px rgba(232,195,106,.35)}
+  .gruppe .gfoto{background:linear-gradient(160deg,#1e2858,#10163a);cursor:zoom-in;position:relative}
+  .gruppe .gfoto img{width:100%;height:auto}
+  .gruppe .gfoto .tom{aspect-ratio:3/2;display:grid;place-items:center;font-size:48px;opacity:.4;cursor:default}
+  .gruppe .gtxt{padding:16px 16px 18px}
+  .gruppe h3{font-size:24px;color:var(--gull2)}
+  .gruppe .spiller{color:var(--gull);font-size:14px;font-weight:600;margin-top:2px}
+  .navneliste{columns:2;column-gap:18px;margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+  @media(min-width:600px){.navneliste{columns:3}}
+  .navneliste li{break-inside:avoid;padding:2px 0}
+  .navneliste li.hit{color:var(--natt);background:var(--gull);border-radius:4px;padding:2px 6px;margin:0 -6px}
+  .antall{color:var(--dempa);font-size:13px;margin-top:10px}
+
+  /* crew */
+  .crew{display:grid;gap:0;border-top:1px solid var(--linje)}
+  .crew div{display:grid;grid-template-columns:1fr;padding:10px 0;border-bottom:1px solid var(--linje)}
+  @media(min-width:560px){.crew div{grid-template-columns:1fr 1fr;gap:16px}}
+  .crew span{color:var(--dempa);font-size:14px}
+  .crew b{font-weight:600}
+
+  /* galleri */
+  .galleri{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  .galleri img{aspect-ratio:1;object-fit:cover;border-radius:10px;cursor:zoom-in}
+
+  /* sponsorer */
+  .niva{margin-bottom:26px}
+  .niva h3{font-size:15px;font-family:"Nunito Sans",sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--gull);font-weight:700;margin-bottom:12px;text-align:center}
+  .logoer{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+  .logo{background:#fbf8f0;border-radius:12px;display:grid;place-items:center;padding:14px 16px;width:calc(50% - 6px);min-height:84px;text-align:center}
+  .logo img{max-height:56px;width:auto;object-fit:contain}
+  .logo span{color:#1b1f3a;font-weight:700;font-size:15px;line-height:1.25}
+  .niva.stor .logo{width:100%;min-height:120px}
+  .niva.stor .logo img{max-height:84px}
+  @media(min-width:600px){.logo{width:calc(33.3% - 8px)}}
+
+  .takk{text-align:center;font-family:Fraunces,serif;font-size:19px;color:var(--gull2);max-width:620px;margin:10px auto 0}
+
+  footer{text-align:center;padding:48px 0 calc(40px + env(safe-area-inset-bottom));color:var(--dempa);font-size:14px}
+  footer .stjerne{font-size:28px;margin-bottom:8px}
+
+  /* lysboks */
+  .lysboks{position:fixed;inset:0;background:rgba(5,7,18,.96);z-index:50;display:none;align-items:center;justify-content:center;padding:12px}
+  .lysboks.vis{display:flex}
+  .lysboks img{max-height:92vh;width:auto;border-radius:8px}
+  .lysboks button{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;font:600 15px "Nunito Sans";background:var(--gull);color:var(--natt);border:0;border-radius:99px;padding:8px 16px}
+</style>
+</head>
+<body>
+<div class="himmel" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="stjerne">⭐</div>
+    <div class="liten" id="undertittel"></div>
+    <h1 id="tittel"></h1>
+    <div class="aar">Program <span id="aar"></span></div>
+    <div class="plakat" id="plakat" hidden></div>
+    <div class="info" id="info"></div>
+    <div class="opphav" id="opphav"></div>
+  </div>
+</header>
+
+<nav><div class="wrap" id="meny"></div></nav>
+
+<main class="wrap" id="innhold"></main>
+
+<footer>
+  <div class="stjerne">⭐</div>
+  <div id="fot"></div>
+</footer>
+
+<div class="lysboks" id="lysboks" role="dialog" aria-modal="true">
+  <button type="button" id="lukk">Lukk</button>
+  <img id="lysbilde" alt="">
+</div>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const P = PROGRAM;
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const linjer = (t) => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
+  const STJERNE = '<div class="tom">⭐</div>';
+  // bilde som faller tilbake til stjerne om fila manglar
+  const bilde = (src, alt, extra = "") => src
+    ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra} onerror="this.outerHTML='${STJERNE.replace(/"/g,"&quot;")}'">`
+    : STJERNE;
+
+  document.title = `${P.tittel} ${P.aar} – Program`;
+  $("#tittel").textContent = P.tittel;
+  $("#aar").textContent = P.aar;
+  $("#undertittel").textContent = P.undertittel;
+
+  if (P.plakat) {
+    const pl = $("#plakat");
+    const img = new Image();
+    img.onload = () => { pl.hidden = false; pl.appendChild(img); };
+    img.alt = "Plakat"; img.src = P.plakat;
+  }
+
+  $("#info").innerHTML =
+    `<div><strong>${esc(P.sted)}</strong></div>` +
+    (P.forestillinger || []).map(f => `<div>${esc(f)}</div>`).join("") +
+    (P.varighet ? `<div>${esc(P.varighet)}</div>` : "");
+  $("#opphav").innerHTML = (P.opphav || []).map(([k, v]) => `<div><b>${esc(k)}</b> ${esc(v)}</div>`).join("");
+
+  const seksjoner = [];
+  const legg = (id, navn, html) => { if (html) seksjoner.push({ id, navn, html }); };
+
+  // Velkommen
+  if (P.velkommen && P.velkommen.tekst?.length) {
+    legg("velkommen", "Velkommen", `
+      <h2>${esc(P.velkommen.tittel)}</h2><div class="strek"></div>
+      <div class="tekst">${P.velkommen.tekst.map(p => `<p>${esc(p)}</p>`).join("")}
+      ${P.velkommen.signatur ? `<p class="signatur">${esc(P.velkommen.signatur)}</p>` : ""}</div>`);
+  }
+
+  // Handling
+  if (P.handling?.length) {
+    legg("handling", "Handlingen", `
+      <h2>Handlingen</h2><div class="strek"></div>
+      <div class="tekst">${P.handling.map(p => `<p>${esc(p)}</p>`).join("")}</div>`);
+  }
+
+  // Roller
+  if (P.roller?.length) {
+    legg("roller", "Roller", `
+      <h2>Rolleliste</h2><div class="strek"></div>
+      <div class="roller">${P.roller.map(r => `
+        <article class="rolle" data-navn="${esc(r.navn)}">
+          <div class="foto">${bilde(r.bilde ? "bilder/portretter/" + r.bilde : "", r.navn)}</div>
+          <div class="txt"><div class="r">${esc(r.rolle)}</div><div class="n">${esc(r.navn)}</div></div>
+        </article>`).join("")}</div>`);
+  }
+
+  // Ensemble
+  const grupper = (P.grupper || []).map((g, i) => ({ ...g, id: "g" + i, liste: linjer(g.navn) }));
+  if (grupper.length) {
+    const totalt = grupper.reduce((s, g) => s + g.liste.length, 0) + (P.roller || []).length;
+    legg("ensemble", "Ensemble", `
+      <h2>Ensemble</h2><div class="strek"></div>
+      ${totalt > 40 ? `<p class="tekst" style="color:var(--dempa);margin-top:-8px">${totalt} aktører på scenen i år.</p>` : ""}
+      <div class="sok"><input id="sok" type="search" placeholder="Finn noen du kjenner" autocomplete="off" aria-label="Søk etter navn"><div class="treff" id="treff"></div></div>
+      ${grupper.map(g => `
+        <article class="gruppe" id="${g.id}">
+          ${(g.bilder || []).length ? g.bilder.map(b => `<div class="gfoto">${bilde("bilder/grupper/" + b, g.gruppe, 'data-zoom="1"')}</div>`).join("") : `<div class="gfoto">${STJERNE}</div>`}
+          <div class="gtxt">
+            <h3>${esc(g.gruppe)}</h3>
+            ${g.spiller ? `<div class="spiller">${esc(g.spiller)}</div>` : ""}
+            ${g.liste.length ? `<ul class="navneliste">${g.liste.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+          </div>
+        </article>`).join("")}`);
+  }
+
+  // Crew
+  if (P.crew?.length) {
+    legg("crew", "Bak scenen", `
+      <h2>Bak scenen</h2><div class="strek"></div>
+      <div class="crew">${P.crew.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>`);
+  }
+
+  // Galleri
+  if (P.galleri?.length) {
+    legg("galleri", "Bilder", `
+      <h2>Fra prøvene</h2><div class="strek"></div>
+      <div class="galleri">${P.galleri.map(b => bilde("bilder/galleri/" + b, "Bilde fra prøvene", 'data-zoom="1"')).join("")}</div>`);
+  }
+
+  // Sponsorer
+  if (P.sponsorer?.length) {
+    legg("sponsorer", "Takk", `
+      <h2>Takk til</h2><div class="strek"></div>
+      ${P.sponsorer.map(n => `
+        <div class="niva ${n.stor ? "stor" : ""}"><h3>${esc(n.niva)}</h3>
+          <div class="logoer">${n.liste.map(s => `<div class="logo">${
+            s.logo ? `<img src="bilder/sponsorer/${esc(s.logo)}" alt="${esc(s.navn)}" loading="lazy" onerror="this.outerHTML='<span>${esc(s.navn).replace(/'/g,"&#39;")}</span>'">` : `<span>${esc(s.navn)}</span>`
+          }</div>`).join("")}</div>
+        </div>`).join("")}
+      ${P.takk ? `<p class="takk">${esc(P.takk)}</p>` : ""}`);
+  }
+
+  $("#innhold").innerHTML = seksjoner.map(s => `<section id="${s.id}">${s.html}</section>`).join("");
+  $("#meny").innerHTML = seksjoner.map(s => `<a href="#${s.id}">${esc(s.navn)}</a>`).join("");
+
+  if (P.om) {
+    $("#fot").innerHTML = `<h3 style="color:var(--gull2);font-size:20px;margin-bottom:6px">${esc(P.om.tittel)}</h3>
+      <p style="max-width:520px;margin:0 auto 10px">${esc(P.om.tekst)}</p>
+      ${P.om.lenke ? `<a href="${esc(P.om.lenke)}">${esc(P.om.lenketekst || P.om.lenke)}</a>` : ""}`;
+  }
+
+  // Aktiv meny ved scroll
+  const lenker = [...document.querySelectorAll("nav a")];
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) {
+      lenker.forEach(a => a.classList.toggle("aktiv", a.getAttribute("href") === "#" + e.target.id));
+      const a = lenker.find(a => a.classList.contains("aktiv"));
+      a && a.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    }
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("main section").forEach(s => obs.observe(s));
+
+  // Søk
+  const sok = $("#sok");
+  if (sok) {
+    const alle = [
+      ...(P.roller || []).map(r => ({ navn: r.navn, hvor: r.rolle, mal: "roller" })),
+      ...grupper.flatMap(g => g.liste.map(n => ({ navn: n, hvor: g.gruppe, mal: g.id }))),
+    ];
+    const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    sok.addEventListener("input", () => {
+      const q = norm(sok.value.trim());
+      const ut = $("#treff");
+      document.querySelectorAll(".navneliste li.hit").forEach(li => li.classList.remove("hit"));
+      if (q.length < 2) { ut.innerHTML = ""; return; }
+      const funn = alle.filter(a => norm(a.navn).includes(q)).slice(0, 12);
+      ut.innerHTML = funn.length
+        ? funn.map((f, i) => `<button type="button" data-i="${i}">${esc(f.navn)}<span>${esc(f.hvor)}</span></button>`).join("")
+        : `<div class="ingen">Fant ingen med det navnet.</div>`;
+      ut.querySelectorAll("button").forEach(b => b.onclick = () => {
+        const f = funn[+b.dataset.i];
+        const mal = document.getElementById(f.mal);
+        if (f.mal !== "roller") {
+          mal.querySelectorAll("li").forEach(li => li.classList.toggle("hit", li.textContent === f.navn));
+          mal.classList.add("glod"); setTimeout(() => mal.classList.remove("glod"), 2400);
+          mal.scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+          const kort = [...document.querySelectorAll(".rolle")].find(k => k.dataset.navn === f.navn);
+          (kort || mal).scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    });
+  }
+
+  // Lysboks for gruppebilder og galleri
+  const lb = $("#lysboks"), lbImg = $("#lysbilde");
+  document.addEventListener("click", e => {
+    const img = e.target.closest("img[data-zoom]");
+    if (img) { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add("vis"); }
+  });
+  const lukk = () => { lb.classList.remove("vis"); lbImg.src = ""; };
+  $("#lukk").onclick = lukk;
+  lb.addEventListener("click", e => { if (e.target === lb) lukk(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") lukk(); });
+})();
+</script>
+</body>
+</html>
