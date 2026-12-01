@@ -162,7 +162,7 @@ const PROGRAM = {
       { navn: "SpareBank 1 Ringerike Hadeland", logo: "sparebank1-rh.png" },
     ]},
     { niva: "Med støtte fra", liste: [
-      { navn: "SpareBankstiftelsen Jevnaker Lunner Nittedal", logo: "sparebankstiftelsen.png" },
+      { navn: "SpareBankstiftelsen Jevnaker Lunner Nittedal", logo: "sparebankstiftelsen.jpg" },
     ]},
     { niva: "Sponsorer", liste: [
       { navn: "Brannsystemer", logo: "brannsystemer.png" },
