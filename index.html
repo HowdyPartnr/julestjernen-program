@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Reisen til Julestjernen 2026 – Program</title>
+<title>Reisen til Julestjernen 2026: Program</title>
 <meta name="description" content="Digitalt program for Reisen til Julestjernen 2026. Nittedal Teater og Teatersmia, Kulturverket Flammen 19. og 20. desember.">
 <meta name="theme-color" content="#0b1026">
-<meta property="og:title" content="Reisen til Julestjernen 2026 – Program">
+<meta property="og:title" content="Reisen til Julestjernen 2026: Program">
 <meta property="og:description" content="Nittedal Teater og Teatersmia. Kulturverket Flammen 19. og 20. desember 2026.">
 <meta property="og:image" content="bilder/plakat.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
@@ -181,7 +181,7 @@
     ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra} onerror="this.outerHTML='${STJERNE.replace(/"/g,"&quot;")}'">`
     : STJERNE;
 
-  document.title = `${P.tittel} ${P.aar} – Program`;
+  document.title = `${P.tittel} ${P.aar}: Program`;
   $("#tittel").textContent = P.tittel;
   $("#aar").textContent = P.aar;
   $("#undertittel").textContent = P.undertittel;

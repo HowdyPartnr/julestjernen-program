@@ -1,5 +1,5 @@
 // =====================================================================
-//  REISEN TIL JULESTJERNEN 2026 – ALT INNHOLD I PROGRAMMET
+//  REISEN TIL JULESTJERNEN 2026: ALT INNHOLD I PROGRAMMET
 //  Rett tekst her. index.html treng du ikkje røre.
 //  Bilder: legg fila i rett mappe under bilder/ og skriv filnavnet her.
 //  Manglar eit bilde, viser sida ei stjerne i staden. Ingenting krasjer.
