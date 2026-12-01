@@ -7,11 +7,10 @@ Digitalt program som publikum åpner på mobilen via QR-kode. Hostes på Vercel.
 ```
 09 Program/
 ├── index.html        Selve sida. Trenger du ikkje røre.
-├── data.js           ALT innhold: tekst, roller, grupper, navn, crew, sponsorer
+├── data.js           ALT innhold: tekst, grupper, navn og roller, crew, sponsorer
 ├── bilder/
 │   ├── plakat.jpg    Forsidebildet
-│   ├── portretter/   Ett bilde per rolle (alma.jpg, morten.jpg osv.)
-│   ├── grupper/      Gruppebildene (barnesmia1.jpg, juniorsmia.jpg osv.)
+│   ├── grupper/      Alle gruppebildene (skuespillerne.jpg, barnesmia1.jpg, dgt.jpg osv.)
 │   ├── sponsorer/    Logoer, PNG med gjennomsiktig bakgrunn
 │   └── galleri/      Prøvebilder, valgfritt
 ├── qr/               QR-koden havner her
@@ -25,7 +24,7 @@ Mangler et bilde, viser sida ei stjerne. Mangler en logo, står sponsornavnet so
 ## Slik jobber du
 
 1. Åpne mappa i VS Code (eller TextEdit/gedit, alt går).
-2. Rett i `data.js`. Navn i gruppene limes inn mellom ``` ` ` ```, én person per linje.
+2. Rett i `data.js`. Alle medvirkende vises som grupper: Skuespillerne, Teatersmia (med undergruppene) og DGT. Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå over navnet.
 3. Dobbeltklikk `index.html` for å se resultatet i nettleseren. Oppdater sida etter hver endring.
 4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `./krymp-bilder.sh` etterpå, så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
 
@@ -67,8 +66,8 @@ Bruk `qr/qr-program.svg` til trykk og `qr/qr-program.png` til skjerm og SoMe.
 
 ## Sjekkliste før premiere
 
-- Navnelister for alle sju gruppene limt inn
-- Gruppebilder og portretter lagt inn og krympet
+- Navnelister limt inn for alle Smia-gruppene og DGT
+- Gruppebilder lagt inn og krympet (skuespillerne, de seks Smia-gruppene og DGT)
 - Crew-lista fylt ut (regi, musikk, koreografi, lys, lyd, scenografi, kostyme, sminke, inspisient)
 - Velkomsttekst godkjent av Lene, signatur fylt inn
 - Varighet fylt inn

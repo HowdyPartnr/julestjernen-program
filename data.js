@@ -9,7 +9,7 @@ const PROGRAM = {
 
   tittel: "Reisen til Julestjernen",
   aar: "2026",
-  undertittel: "Nittedal Teater og Teatersmia",
+  avsender: "Nittedal Teater",
   plakat: "bilder/plakat.jpg",            // forsidebilde (plakaten), valgfritt
 
   forestillinger: [
@@ -31,7 +31,7 @@ const PROGRAM = {
   velkommen: {
     tittel: "Velkommen inn i eventyret",
     tekst: [
-      "Reisen til Julestjernen har vært julestemning i Norge i over hundre år, og i år er det vår tur igjen. Over hundre aktører fra Nittedal Teater og alle gruppene i Teatersmia står på scenen, fra de minste snøfnuggene til hele hoffet på slottet.",
+      "Reisen til Julestjernen har vært julestemning i Norge i over hundre år, og i år er det vår tur igjen. Over hundre aktører står på scenen, fra de minste snøfnuggene til hele hoffet på slottet.",
       "De fleste har øvd siden i høst, og mange står på en stor scene for første gang. Det er noe eget med det.",
       "Len deg tilbake, syng gjerne med på de kjente sangene, og ta med deg litt julestjerne hjem.",
     ],
@@ -45,56 +45,73 @@ const PROGRAM = {
     "Men Greven og Heksa har sine egne planer, og det har de hatt helt siden den julekvelden for mange år siden.",
   ],
 
-  // ---------- Rolleliste ----------
-  // bilde: filnavn i bilder/portretter/
-  roller: [
-    { rolle: "Sonja",                                       navn: "Alma Stein Dahle",                 bilde: "alma.jpg" },
-    { rolle: "Kongen",                                      navn: "Morten Hansen",                    bilde: "morten.jpg" },
-    { rolle: "Greven",                                      navn: "Håvard Hestetun",                  bilde: "havard.jpg" },
-    { rolle: "Heksa",                                       navn: "Johanne Setså",                    bilde: "johanne.jpg" },
-    { rolle: "Ole",                                         navn: "Bendik Simensen",                  bilde: "bendik.jpg" },
-    { rolle: "Petrine",                                     navn: "Marit Næss Westerberg",            bilde: "marit.jpg" },
-    { rolle: "Magisteren",                                  navn: "Lasse Friborg",                    bilde: "lasse.jpg" },
-    { rolle: "Stjernetyderen, Hoffnarren og Bamse Brakar",  navn: "Sondre Wingar-Elnes",              bilde: "sondre.jpg" },
-    { rolle: "Kvinnen, Dronningen og Sangfuglen",           navn: "Aleksandra Ingebretsen",           bilde: "aleksandra.jpg" },
-    { rolle: "Nissefar",                                    navn: "Emil Bræin Furuli",                bilde: "emil-bf.jpg" },
-    { rolle: "Nissemor",                                    navn: "Tara Færø Johnsen",                bilde: "tara.jpg" },
-    { rolle: "Julemannen",                                  navn: "Simen Thoresen",                   bilde: "simen.jpg" },
-    { rolle: "Dattera til Heksa",                           navn: "Sophia Kennholt",                  bilde: "sophia.jpg" },
-    { rolle: "Gulltopp",                                    navn: "Aurora Stein Dahle",               bilde: "aurora.jpg" },
-    { rolle: "Røver 1",                                     navn: "Julia Kennholt",                   bilde: "julia.jpg" },
-    { rolle: "Røver 2",                                     navn: "Emil Haugmark Bjørklund",          bilde: "emil-hb.jpg" },
-    { rolle: "Herolden",                                    navn: "Fredrik Schatvedt Pedersen",       bilde: "fredrik.jpg" },
-    { rolle: "Barnepiken",                                  navn: "Silje Unhjem Fagerholt-Gunnarsen", bilde: "silje.jpg" },
-    { rolle: "Nordavinden (stemme)",                        navn: "Trygve",                           bilde: "" },
-  ],
-
-  // ---------- Ensemble / gruppebilder ----------
-  // bilder: filnavn i bilder/grupper/  Fleire bilder per gruppe går fint.
-  // navn: lim inn lista mellom ` `, éin person per linje.
-  // spiller: kva gruppa er med på i stykket
-  grupper: [
-    { gruppe: "Barnesmia 1",  spiller: "Nisser og snøfnugg",                        bilder: ["barnesmia1.jpg"],
-      navn: `
-      ` },
-    { gruppe: "Barnesmia 2",  spiller: "Nisser og snøfnugg",                        bilder: ["barnesmia2.jpg"],
-      navn: `
-      ` },
-    { gruppe: "Juniorsmia",   spiller: "Nisser, levende leker og julegaver",        bilder: ["juniorsmia.jpg"],
-      navn: `
-      ` },
-    { gruppe: "Prosjektsmia", spiller: "Hoffet, nisser, levende leker og julegaver", bilder: ["prosjektsmia.jpg"],
-      navn: `
-      ` },
-    { gruppe: "Ungdomssmia",  spiller: "Hoffet, nisser, levende leker og julegaver", bilder: ["ungdomssmia.jpg"],
-      navn: `
-      ` },
-    { gruppe: "Voksensmia",   spiller: "Hoffet og nisser",                          bilder: ["voksensmia.jpg"],
-      navn: `
-      ` },
-    { gruppe: "DGT",          spiller: "Hoffet",                                    bilder: ["dgt.jpg"],
-      navn: `
-      ` },
+  // ---------- Medvirkende: alt vises som gruppebilder ----------
+  // Hver del får egen knapp i menyen øverst.
+  // grupper:  gruppe = navn på gruppa, spiller = kva de er i stykket,
+  //           bilder = filnavn i bilder/grupper/ (fleire går fint),
+  //           navn   = lim inn mellom ` `, éin per linje.
+  //           Skriv "Rolle: Navn" på linja, så vises rollen i gull over navnet.
+  medvirkende: [
+    {
+      del: "Skuespillerne",
+      grupper: [
+        { gruppe: "Skuespillerne", spiller: "", bilder: ["skuespillerne.jpg"],
+          navn: `
+            Sonja: Alma Stein Dahle
+            Kongen: Morten Hansen
+            Greven: Håvard Hestetun
+            Heksa: Johanne Setså
+            Ole: Bendik Simensen
+            Petrine: Marit Næss Westerberg
+            Magisteren: Lasse Friborg
+            Stjernetyderen, Hoffnarren og Bamse Brakar: Sondre Wingar-Elnes
+            Kvinnen, Dronningen og Sangfuglen: Aleksandra Ingebretsen
+            Nissefar: Emil Bræin Furuli
+            Nissemor: Tara Færø Johnsen
+            Julemannen: Simen Thoresen
+            Dattera til Heksa: Sophia Kennholt
+            Gulltopp: Aurora Stein Dahle
+            Røver 1: Julia Kennholt
+            Røver 2: Emil Haugmark Bjørklund
+            Herolden: Fredrik Schatvedt Pedersen
+            Barnepiken: Silje Unhjem Fagerholt-Gunnarsen
+            Nordavinden (stemme): Trygve
+          ` },
+      ],
+    },
+    {
+      del: "Teatersmia",
+      intro: "Teatersmia er teaterskolen til Nittedal Teater.",
+      grupper: [
+        { gruppe: "Barnesmia 1",  spiller: "Nisser og snøfnugg",                         bilder: ["barnesmia1.jpg"],
+          navn: `
+          ` },
+        { gruppe: "Barnesmia 2",  spiller: "Nisser og snøfnugg",                         bilder: ["barnesmia2.jpg"],
+          navn: `
+          ` },
+        { gruppe: "Juniorsmia",   spiller: "Nisser, levende leker og julegaver",         bilder: ["juniorsmia.jpg"],
+          navn: `
+          ` },
+        { gruppe: "Prosjektsmia", spiller: "Hoffet, nisser, levende leker og julegaver", bilder: ["prosjektsmia.jpg"],
+          navn: `
+          ` },
+        { gruppe: "Ungdomssmia",  spiller: "Hoffet, nisser, levende leker og julegaver", bilder: ["ungdomssmia.jpg"],
+          navn: `
+          ` },
+        { gruppe: "Voksensmia",   spiller: "Hoffet og nisser",                           bilder: ["voksensmia.jpg"],
+          navn: `
+          ` },
+      ],
+    },
+    {
+      del: "DGT",
+      intro: "",
+      grupper: [
+        { gruppe: "DGT", spiller: "Hoffet", bilder: ["dgt.jpg"],
+          navn: `
+          ` },
+      ],
+    },
   ],
 
   // ---------- Bak scenen ----------
@@ -105,7 +122,7 @@ const PROGRAM = {
     ["Assisterende produksjonsleder", "Aleksandra Ingebretsen"],
     ["Koordinator Teatersmia", "Johanne Setså"],
     ["Markedsføring, plakat og program", "Håvard Hestetun"],
-    ["PR og portrettfoto", "Morten Hansen"],
+    ["PR", "Morten Hansen"],
     // ["Regi", ""],
     // ["Musikalsk ansvarlig", ""],
     // ["Koreografi", ""],
@@ -155,8 +172,8 @@ const PROGRAM = {
   takk: "Takk til Kulturverket Flammen og til alle foreldre og frivillige som har sydd, bygd, kjørt, bakt og heiet. Uten dere blir det ingen jul på scenen.",
 
   om: {
-    tittel: "Om Nittedal Teater og Teatersmia",
-    tekst: "Nittedal Teater lager teater for og med folk i Nittedal. Teatersmia er teaterskolen vår, med grupper for barn, ungdom og voksne. Har du lyst til å være med neste gang?",
+    tittel: "Om Nittedal Teater",
+    tekst: "Nittedal Teater lager teater for og med folk i Nittedal, med egen teaterskole for barn, ungdom og voksne. Har du lyst til å være med neste gang?",
     lenke: "https://www.nittedalteater.no",
     lenketekst: "nittedalteater.no",
   },

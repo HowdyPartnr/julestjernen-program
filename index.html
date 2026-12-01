@@ -69,16 +69,11 @@
   .signatur{font-family:Fraunces,serif;font-style:italic;color:var(--gull)}
 
   /* roller */
-  .roller{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  @media(min-width:600px){.roller{grid-template-columns:repeat(3,1fr)}}
-  @media(min-width:800px){.roller{grid-template-columns:repeat(4,1fr)}}
-  .rolle{background:var(--kort);border:1px solid var(--linje);border-radius:var(--r);overflow:hidden}
-  .rolle .foto{aspect-ratio:4/5;background:linear-gradient(160deg,#1e2858,#10163a);display:grid;place-items:center;overflow:hidden}
-  .rolle .foto img{width:100%;height:100%;object-fit:cover}
-  .rolle .tom{font-size:40px;opacity:.5}
-  .rolle .txt{padding:10px 12px 14px}
-  .rolle .r{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--gull);font-weight:700;line-height:1.3}
-  .rolle .n{font-family:Fraunces,serif;font-size:17px;margin-top:4px;line-height:1.25}
+  .navneliste.rolleliste{columns:1;display:grid;gap:10px}
+  @media(min-width:600px){.navneliste.rolleliste{grid-template-columns:1fr 1fr;column-gap:20px}}
+  .rolleliste li{font-family:Fraunces,serif;font-size:17px;line-height:1.25}
+  .rolleliste small{display:block;font-family:"Nunito Sans",sans-serif;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--gull);font-weight:700;margin-bottom:2px}
+  .rolleliste li.hit small{color:var(--natt)}
 
   /* søk */
   .sok{position:relative;margin:0 0 26px}
@@ -184,7 +179,7 @@
   document.title = `${P.tittel} ${P.aar}: Program`;
   $("#tittel").textContent = P.tittel;
   $("#aar").textContent = P.aar;
-  $("#undertittel").textContent = P.undertittel;
+  $("#undertittel").textContent = P.avsender;
 
   if (P.plakat) {
     const pl = $("#plakat");
@@ -217,35 +212,40 @@
       <div class="tekst">${P.handling.map(p => `<p>${esc(p)}</p>`).join("")}</div>`);
   }
 
-  // Roller
-  if (P.roller?.length) {
-    legg("roller", "Roller", `
-      <h2>Rolleliste</h2><div class="strek"></div>
-      <div class="roller">${P.roller.map(r => `
-        <article class="rolle" data-navn="${esc(r.navn)}">
-          <div class="foto">${bilde(r.bilde ? "bilder/portretter/" + r.bilde : "", r.navn)}</div>
-          <div class="txt"><div class="r">${esc(r.rolle)}</div><div class="n">${esc(r.navn)}</div></div>
-        </article>`).join("")}</div>`);
-  }
-
-  // Ensemble
-  const grupper = (P.grupper || []).map((g, i) => ({ ...g, id: "g" + i, liste: linjer(g.navn) }));
-  if (grupper.length) {
-    const totalt = grupper.reduce((s, g) => s + g.liste.length, 0) + (P.roller || []).length;
-    legg("ensemble", "Ensemble", `
-      <h2>Ensemble</h2><div class="strek"></div>
-      ${totalt > 40 ? `<p class="tekst" style="color:var(--dempa);margin-top:-8px">${totalt} aktører på scenen i år.</p>` : ""}
-      <div class="sok"><input id="sok" type="search" placeholder="Finn noen du kjenner" autocomplete="off" aria-label="Søk etter navn"><div class="treff" id="treff"></div></div>
-      ${grupper.map(g => `
+  // Medvirkende: alt som gruppebilder, ein seksjon per del
+  // "Rolle: Navn" på ei linje gir rolle i gull over navnet
+  const deler = (P.medvirkende || []).map((d, di) => ({
+    ...d, id: "del" + di,
+    grupper: (d.grupper || []).map((g, gi) => ({
+      ...g, id: `g${di}-${gi}`,
+      liste: linjer(g.navn).map(l => {
+        const i = l.indexOf(":");
+        return i > 0 ? { rolle: l.slice(0, i).trim(), navn: l.slice(i + 1).trim() } : { rolle: "", navn: l };
+      }),
+    })),
+  }));
+  const alleGrupper = deler.flatMap(d => d.grupper);
+  const totalt = alleGrupper.reduce((s, g) => s + g.liste.length, 0);
+  deler.forEach((d, di) => {
+    legg(d.id, d.del, `
+      ${di === 0 ? `<div class="sok"><input id="sok" type="search" placeholder="Finn noen du kjenner" autocomplete="off" aria-label="Søk etter navn"><div class="treff" id="treff"></div></div>
+        ${totalt > 40 ? `<p class="tekst" style="color:var(--dempa);margin:-14px 0 22px;font-size:14px">${totalt} aktører på scenen i år.</p>` : ""}` : ""}
+      <h2>${esc(d.del)}</h2><div class="strek"></div>
+      ${d.intro ? `<p class="tekst" style="margin-top:-8px">${esc(d.intro)}</p>` : ""}
+      ${d.grupper.map(g => {
+        const roller = g.liste.some(x => x.rolle);
+        return `
         <article class="gruppe" id="${g.id}">
           ${(g.bilder || []).length ? g.bilder.map(b => `<div class="gfoto">${bilde("bilder/grupper/" + b, g.gruppe, 'data-zoom="1"')}</div>`).join("") : `<div class="gfoto">${STJERNE}</div>`}
           <div class="gtxt">
-            <h3>${esc(g.gruppe)}</h3>
+            ${g.gruppe !== d.del ? `<h3>${esc(g.gruppe)}</h3>` : ""}
             ${g.spiller ? `<div class="spiller">${esc(g.spiller)}</div>` : ""}
-            ${g.liste.length ? `<ul class="navneliste">${g.liste.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+            ${g.liste.length ? `<ul class="navneliste ${roller ? "rolleliste" : ""}">${g.liste.map(x =>
+              `<li data-navn="${esc(x.navn)}">${x.rolle ? `<small>${esc(x.rolle)}</small>` : ""}${esc(x.navn)}</li>`).join("")}</ul>` : ""}
           </div>
-        </article>`).join("")}`);
-  }
+        </article>`;
+      }).join("")}`);
+  });
 
   // Crew
   if (P.crew?.length) {
@@ -298,8 +298,7 @@
   const sok = $("#sok");
   if (sok) {
     const alle = [
-      ...(P.roller || []).map(r => ({ navn: r.navn, hvor: r.rolle, mal: "roller" })),
-      ...grupper.flatMap(g => g.liste.map(n => ({ navn: n, hvor: g.gruppe, mal: g.id }))),
+      ...alleGrupper.flatMap(g => g.liste.map(x => ({ navn: x.navn, hvor: x.rolle || g.gruppe, mal: g.id }))),
     ];
     const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
     sok.addEventListener("input", () => {
@@ -314,14 +313,9 @@
       ut.querySelectorAll("button").forEach(b => b.onclick = () => {
         const f = funn[+b.dataset.i];
         const mal = document.getElementById(f.mal);
-        if (f.mal !== "roller") {
-          mal.querySelectorAll("li").forEach(li => li.classList.toggle("hit", li.textContent === f.navn));
-          mal.classList.add("glod"); setTimeout(() => mal.classList.remove("glod"), 2400);
-          mal.scrollIntoView({ behavior: "smooth", block: "start" });
-        } else {
-          const kort = [...document.querySelectorAll(".rolle")].find(k => k.dataset.navn === f.navn);
-          (kort || mal).scrollIntoView({ behavior: "smooth", block: "center" });
-        }
+        mal.querySelectorAll("li").forEach(li => li.classList.toggle("hit", li.dataset.navn === f.navn));
+        mal.classList.add("glod"); setTimeout(() => mal.classList.remove("glod"), 2400);
+        mal.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
   }
