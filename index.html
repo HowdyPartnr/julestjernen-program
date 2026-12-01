@@ -61,7 +61,7 @@
   .prikker li{display:flex;align-items:baseline;gap:6px;padding:5px 0}
   .prikker .v{flex:0 1 auto;font-style:italic}
   .prikker .fyll{flex:1 1 24px;min-width:24px;border-bottom:2px dotted #b7bfd1;transform:translateY(-5px)}
-  .prikker .h{flex:0 1 auto;text-align:right}
+  .prikker .h{flex:0 1 auto;text-align:right;max-width:62%}
   .prikker li.hit .h{background:#f6e7e7;color:var(--rod);padding:0 4px;margin-right:-4px;border-radius:3px}
 
   /* søk */
@@ -147,7 +147,7 @@
   const bilde = (src, alt, extra = "") =>
     `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra} onerror="this.outerHTML='${TOM.replace(/"/g,"&quot;")}'">`;
   const prikkliste = (rader, cls = "") => `<ul class="prikker ${cls}">${rader.map(([v, h]) =>
-    `<li data-navn="${esc(h)}"><span class="v">${esc(v)}</span><span class="fyll"></span><span class="h">${esc(h)}</span></li>`).join("")}</ul>`;
+    `<li data-navn="${esc(h)}"><span class="v">${esc(v)}</span><span class="fyll"></span><span class="h">${esc(h).replace(/-/g, "\u2011")}</span></li>`).join("")}</ul>`;
 
   document.title = `${P.tittel} ${P.aar}: Program`;
 
@@ -203,14 +203,12 @@
     <h2>${esc(d.del)}</h2>
     ${d.intro ? `<p class="tekst" style="margin-top:-6px">${esc(d.intro)}</p>` : ""}
     ${d.grupper.map(g => {
-      const medRoller = g.liste.some(x => x.rolle);
       return `<article class="gruppe" id="${g.id}">
         ${(g.bilder?.length ? g.bilder : [""]).map(b => `<div class="gfoto">${b ? bilde("bilder/grupper/" + b, g.gruppe, 'data-zoom="1"') : TOM}</div>`).join("")}
         ${g.gruppe !== d.del ? `<h3>${esc(g.gruppe)}</h3>` : ""}
         ${g.spiller ? `<div class="spiller">${esc(g.spiller)}</div>` : ""}
-        ${g.liste.length ? (medRoller
-          ? prikkliste(g.liste.map(x => [x.rolle, x.navn]))
-          : `<ul class="navneliste">${g.liste.map(x => `<li data-navn="${esc(x.navn)}">${esc(x.navn)}</li>`).join("")}</ul>`) : ""}
+        ${g.liste.some(x => x.rolle) ? prikkliste(g.liste.filter(x => x.rolle).map(x => [x.rolle, x.navn])) : ""}
+        ${g.liste.some(x => !x.rolle) ? `<ul class="navneliste">${g.liste.filter(x => !x.rolle).map(x => `<li data-navn="${esc(x.navn)}">${esc(x.navn)}</li>`).join("")}</ul>` : ""}
       </article>`;
     }).join("")}`));
 

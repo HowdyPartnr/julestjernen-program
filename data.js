@@ -49,70 +49,66 @@ const PROGRAM = {
     "Men Greven og Heksa har sine egne planer, og det har de hatt helt siden den julekvelden for mange år siden.",
   ],
 
-  // ---------- Medvirkende: alt vises som gruppebilder ----------
-  // Hver del får egen knapp i menyen øverst.
-  // grupper:  gruppe = navn på gruppa, spiller = kva de er i stykket,
-  //           bilder = filnavn i bilder/grupper/ (fleire går fint),
-  //           navn   = lim inn mellom ` `, éin per linje.
-  //           Skriv "Rolle: Navn" på linja, så står rollen til venstre og navnet til høgre.
+  // ---------- Medvirkende: gruppebilder etter scenegrupper ----------
+  // Ett bilde per gruppe i bilder/grupper/ (fleire går fint).
+  // spiller = kven som er med, t.d. Smia-gruppene.
+  // navn: éin per linje mellom ` `.
+  //   "Rolle: Navn" gir rolle til venstre og navn til høgre.
+  //   Linjer utan kolon blir lista under som ensemble.
   medvirkende: [
     {
-      del: "Skuespillerne",
+      del: "Medvirkende",
       grupper: [
-        { gruppe: "Skuespillerne", spiller: "", bilder: ["skuespillerne.jpg"],
+        { gruppe: "Sonja", bilder: ["sonja.jpg"],
           navn: `
             Sonja: Alma Stein Dahle
+          ` },
+        { gruppe: "Kongefamilien", bilder: ["kongefamilien.jpg"],
+          navn: `
             Kongen: Morten Hansen
-            Greven: Håvard Hestetun
-            Heksa: Johanne Setså
+            Dronningen: Aleksandra Ingebretsen
+            Gulltopp: Aurora Stein Dahle
+            Barnepiken: Silje Unhjem Fagerholt-Gunnarsen
+          ` },
+        { gruppe: "Ole og Petrine", bilder: ["ole-og-petrine.jpg"],
+          navn: `
             Ole: Bendik Simensen
             Petrine: Marit Næss Westerberg
-            Magisteren: Lasse Friborg
-            Stjernetyderen, Hoffnarren og Bamse Brakar: Sondre Wingar-Elnes
-            Kvinnen, Dronningen og Sangfuglen: Aleksandra Ingebretsen
-            Nissefar: Emil Bræin Furuli
-            Nissemor: Tara Færø Johnsen
-            Julemannen: Simen Thoresen
+          ` },
+        { gruppe: "Greven, Heksa og Dattera til Heksa", bilder: ["greven-og-heksa.jpg"],
+          navn: `
+            Greven: Håvard Hestetun
+            Heksa: Johanne Setså
             Dattera til Heksa: Sophia Kennholt
-            Gulltopp: Aurora Stein Dahle
+          ` },
+        { gruppe: "Hoffet", spiller: "Voksensmia, Prosjektsmia, Ungdomssmia og DGT", bilder: ["hoffet.jpg"],
+          navn: `
+            Magisteren: Lasse Friborg
+            Herolden: Fredrik Schatvedt Pedersen
+            Stjernetyderen og Hoffnarren: Sondre Wingar-Elnes
+          ` },
+        { gruppe: "Røverne", bilder: ["roverne.jpg"],
+          navn: `
             Røver 1: Julia Kennholt
             Røver 2: Emil Haugmark Bjørklund
-            Herolden: Fredrik Schatvedt Pedersen
-            Barnepiken: Silje Unhjem Fagerholt-Gunnarsen
+          ` },
+        { gruppe: "I skogen", bilder: ["skogen.jpg"],
+          navn: `
+            Kvinnen og Sangfuglen: Aleksandra Ingebretsen
+            Bamse Brakar: Sondre Wingar-Elnes
             Nordavinden (stemme): Trygve
           ` },
-      ],
-    },
-    {
-      del: "Teatersmia",
-      intro: "Teatersmia er teaterskolen til Nittedal Teater.",
-      grupper: [
-        { gruppe: "Barnesmia 1",  spiller: "Nisser og snøfnugg",                         bilder: ["barnesmia1.jpg"],
+        { gruppe: "Nissene", spiller: "Barnesmia 1, Barnesmia 2, Juniorsmia, Prosjektsmia, Ungdomssmia og Voksensmia", bilder: ["nissene.jpg"],
+          navn: `
+            Nissefar: Emil Bræin Furuli
+            Nissemor: Tara Færø Johnsen
+          ` },
+        { gruppe: "Snøfnuggene", spiller: "Barnesmia 1 og Barnesmia 2", bilder: ["snofnuggene.jpg"],
           navn: `
           ` },
-        { gruppe: "Barnesmia 2",  spiller: "Nisser og snøfnugg",                         bilder: ["barnesmia2.jpg"],
+        { gruppe: "Julemannen og julegavene", spiller: "Levende leker og julegaver: Prosjektsmia, Ungdomssmia og Juniorsmia", bilder: ["julemannen.jpg"],
           navn: `
-          ` },
-        { gruppe: "Juniorsmia",   spiller: "Nisser, levende leker og julegaver",         bilder: ["juniorsmia.jpg"],
-          navn: `
-          ` },
-        { gruppe: "Prosjektsmia", spiller: "Hoffet, nisser, levende leker og julegaver", bilder: ["prosjektsmia.jpg"],
-          navn: `
-          ` },
-        { gruppe: "Ungdomssmia",  spiller: "Hoffet, nisser, levende leker og julegaver", bilder: ["ungdomssmia.jpg"],
-          navn: `
-          ` },
-        { gruppe: "Voksensmia",   spiller: "Hoffet og nisser",                           bilder: ["voksensmia.jpg"],
-          navn: `
-          ` },
-      ],
-    },
-    {
-      del: "DGT",
-      intro: "",
-      grupper: [
-        { gruppe: "DGT", spiller: "Hoffet", bilder: ["dgt.jpg"],
-          navn: `
+            Julemannen: Simen Thoresen
           ` },
       ],
     },
