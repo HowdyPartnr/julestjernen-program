@@ -27,7 +27,7 @@ Mangler et bilde, står det "Bilde kommer". Mangler en logo, står sponsornavnet
 ## Slik jobber du
 
 1. Åpne mappa i VS Code (eller TextEdit/gedit, alt går).
-2. Rett i `data.js`. Medvirkende vises som gruppebilder etter scenegrupper: kongefamilien, hoffet, nissene osv. Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå foran navnet.
+2. Rett i `data.js`. Medvirkende er delt i Rollene (scenegrupper som kongefamilien, Ole og Petrine) og Ensemble (Hoffet og Snøfnugg). Navn limes inn mellom ``` ` ` ```, én person per linje. Skriv `Rolle: Navn` om rollen skal stå foran navnet.
 3. Dobbeltklikk `index.html` for å se resultatet i nettleseren. Oppdater sida etter hver endring.
 4. Legg bilder rett i riktig mappe under `bilder/`. Kjør `bash krymp-bilder.sh` før du publiserer første gang (plakaten er 7 MB og hovedlogoen 11 MB nå), så laster sida raskt på mobil. Originalene havner i `originaler/` og blir ikkje lastet opp.
 
@@ -49,7 +49,7 @@ Repoet er HowdyPartnr/julestjernen-program på GitHub, kopla til Vercel-prosjekt
 
 ## Sjekkliste før premiere
 
-- Navn på ensemblet limt inn under riktig scenegruppe (nisser, hoffet, snøfnugg, julegaver)
+- Navn på ensemblet limt inn under Hoffet og Snøfnugg
 - Gruppebilder for alle scenegruppene lagt i Drive, så legg Claude dei inn
 - Crew-lista fylt ut (regi, musikk, koreografi, lys, lyd, scenografi, kostyme, sminke, inspisient)
 - Velkomsttekst godkjent av Lene, signatur fylt inn

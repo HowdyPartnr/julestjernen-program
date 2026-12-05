@@ -56,7 +56,7 @@ const PROGRAM = {
   //   Linjer utan kolon blir lista under som ensemble.
   medvirkende: [
     {
-      del: "Medvirkende",
+      del: "Rollene",
       grupper: [
         { gruppe: "Sonja", bilder: ["sonja.jpg"],
           navn: `
@@ -80,12 +80,6 @@ const PROGRAM = {
             Heksa: Johanne Setså
             Dattera til Heksa: Sophia Kennholt
           ` },
-        { gruppe: "Hoffet", spiller: "Voksensmia, Prosjektsmia, Ungdomssmia og DGT", bilder: ["hoffet.jpg"],
-          navn: `
-            Magisteren: Lasse Friborg
-            Herolden: Fredrik Schatvedt Pedersen
-            Stjernetyderen og Hoffnarren: Sondre Wingar-Elnes
-          ` },
         { gruppe: "Røverne", bilder: ["roverne.jpg"],
           navn: `
             Røver 1: Julia Kennholt
@@ -97,18 +91,30 @@ const PROGRAM = {
             Bamse Brakar: Sondre Wingar-Elnes
             Nordavinden (stemme): Trygve
           ` },
-        { gruppe: "Nissene", spiller: "Barnesmia 1, Barnesmia 2, Juniorsmia, Prosjektsmia, Ungdomssmia og Voksensmia", bilder: ["nissene.jpg"],
+        { gruppe: "Nissefar og Nissemor", bilder: ["nissefar-og-nissemor.jpg"],
           navn: `
             Nissefar: Emil Bræin Furuli
             Nissemor: Tara Færø Johnsen
           ` },
-        { gruppe: "Snøfnuggene", spiller: "Barnesmia 1 og Barnesmia 2", bilder: ["snofnuggene.jpg"],
-          navn: `
-          ` },
-        { gruppe: "Julemannen og julegavene", spiller: "Levende leker og julegaver: Prosjektsmia, Ungdomssmia og Juniorsmia", bilder: ["julemannen.jpg"],
+        { gruppe: "Julemannen", bilder: ["julemannen.jpg"],
           navn: `
             Julemannen: Simen Thoresen
           ` },
+      ],
+    },
+    {
+      del: "Ensemble",
+      grupper: [
+        { gruppe: "Hoffet", spiller: "Voksensmia, Prosjektsmia, Ungdomssmia og DGT", bilder: ["hoffet.jpg"],
+          navn: `
+            Magisteren: Lasse Friborg
+            Herolden: Fredrik Schatvedt Pedersen
+            Stjernetyderen og Hoffnarren: Sondre Wingar-Elnes
+          ` },
+        { gruppe: "Snøfnugg", spiller: "Barnesmia 1 og Barnesmia 2", bilder: ["snofnugg.jpg"],
+          navn: `
+          ` },
+        // Nisser og levende leker kjem her om dei ikkje overlappar med gruppene over.
       ],
     },
   ],
