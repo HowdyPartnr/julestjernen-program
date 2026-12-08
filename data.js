@@ -42,7 +42,7 @@ const PROGRAM = {
       "Et stort ensemble av profesjonelle skuespillere og amatører fra hele Teatersmia i Nittedal Teater vil gjøre sitt til at julestemningen blir tent i Flammen. Dette blir en juleopplevelse du ikke vil gå glipp av.",
       "Du får blant annet se Alma Stein Dahle i rollen som Sonja, Håvard Hestetun i rollen som Greven og Johanne Setså i rollen som Heksa. Og ikke minst vår alles kjære Morten Hansen som Kongen.",
     ],
-    signatur: "",
+    signatur: "Tekst: Morten Hansen",
   },
 
   handling: [],
