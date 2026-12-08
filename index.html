@@ -178,7 +178,7 @@
   const seksjoner = [];
   const legg = (id, navn, html) => seksjoner.push({ id, navn, html });
 
-  if (P.velkommen?.tekst?.length) legg("velkommen", "Velkommen", `
+  if (P.velkommen?.tekst?.length) legg("velkommen", P.velkommen.meny || "Velkommen", `
     <h2>${esc(P.velkommen.tittel)}</h2>
     <div class="tekst">${P.velkommen.tekst.map(p => `<p>${esc(p)}</p>`).join("")}
     ${P.velkommen.signatur ? `<p class="signatur">${esc(P.velkommen.signatur)}</p>` : ""}</div>`);

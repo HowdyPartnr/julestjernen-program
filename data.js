@@ -30,23 +30,22 @@ const PROGRAM = {
     ["Regi", "Lene Hagen"],
   ],
 
-  // ---------- Velkommen ----------
+  // ---------- Om forestillingen ----------
+  // Teksten er promoteksten til Morten Hansen (29.09.2026).
   velkommen: {
-    tittel: "Velkommen inn i eventyret",
+    meny: "Om forestillingen",
+    tittel: "Om forestillingen",
     tekst: [
-      "Reisen til Julestjernen har vært julestemning i Norge i over hundre år, og i år er det vår tur igjen. Over hundre aktører står på scenen, fra de minste snøfnuggene til hele hoffet på slottet.",
-      "De fleste har øvd siden i høst, og mange står på en stor scene for første gang. Det er noe eget med det.",
-      "Len deg tilbake, syng gjerne med på de kjente sangene, og ta med deg litt julestjerne hjem.",
+      "Når vintermørket har senket seg over Nittedal og snøen knitrer når du går, åpner vi dørene til varme, lys og julemagi i Kulturverket Flammen. «Reisen til Julestjernen» er årets juleforestilling, til hele familien, fra Nittedal Teater.",
+      "Bli med lille Sonja på hennes magiske reise på jakt etter den forsvunnede julestjernen. En reise hvor hun må overvinne den onde greven og den fæle heksa, og får hjelp av skogsnisser, småfugler, nordavinden og selveste julenissen.",
+      "Dette er historien om håp og savn, sorg og glede, og om at julen er en tid for å ta vare på hverandre. Om julestjernen til slutt vil skinne, får dere se i Nittedals storstue siste helg før julaften.",
+      "Et stort ensemble av profesjonelle skuespillere og amatører fra hele Teatersmia i Nittedal Teater vil gjøre sitt til at julestemningen blir tent i Flammen. Dette blir en juleopplevelse du ikke vil gå glipp av.",
+      "Du får blant annet se Alma Stein Dahle i rollen som Sonja, Håvard Hestetun i rollen som Greven og Johanne Setså i rollen som Heksa. Og ikke minst vår alles kjære Morten Hansen som Kongen.",
     ],
-    signatur: "",                         // t.d. "Lene Hagen, regissør"
+    signatur: "",
   },
 
-  // ---------- Handlingen ----------
-  handling: [
-    "En julekveld for mange år siden forsvant prinsesse Gulltopp fra slottet. Hun ville gå ut i skogen og gi gullhjertet sitt til julestjernen, og kom aldri tilbake. Siden har kongen vært hard og bitter, og det har ikke vært ekte jul på slottet.",
-    "Den lille jenta Sonja lover kongen å hente julestjernen til ham. Hun går til venstre, for det er hjertesiden. På veien møter hun nisser, Bamse Brakar, Nordavinden, snøfnugg og selveste Julemannen.",
-    "Men Greven og Heksa har sine egne planer, og det har de hatt helt siden den julekvelden for mange år siden.",
-  ],
+  handling: [],
 
   // ---------- Medvirkende: gruppebilder etter scenegrupper ----------
   // Ett bilde per gruppe i bilder/grupper/ (fleire går fint).
