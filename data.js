@@ -186,7 +186,7 @@ const PROGRAM = {
     ]},
   ],
 
-  fasteSponsorer: "Nokab AS · SpareBank 1 Ringerike Hadeland · Copycat Lillestrøm AS · Andvord AS · Solregn AS · Askepott Catering AS · Ni Hao · Gnisten · Nittedal Indoor Golf AS · Nittedal Renseri AS",
+  fasteSponsorer: "Nokab AS · SpareBank 1 Ringerike Hadeland · Mediehuset Andvord · Solregn AS · Askepott Catering AS · Ni Hao · Gnisten · Nittedal Indoor Golf AS · Nittedal Renseri AS",
   medlemAv: "Norske Kulturarrangører · Fundraising Norge · Akershus Teaterråd · Nittedal Kulturråd · Norske Historiske Spel · Nittedal Næringsforening · Historielaget · Kruttverkets venner · Nittedal Bygdetun · NATF · Dissimilis",
 
   takk: "Takk til Kulturverket Flammen og til alle foreldre og frivillige som har sydd, bygd, kjørt, bakt og heiet. Uten dere blir det ingen jul på scenen.",
