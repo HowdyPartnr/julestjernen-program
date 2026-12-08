@@ -136,8 +136,9 @@ const PROGRAM = {
     ["Prosjektkoordinator", "Lasse Friborg"],
     ["Assisterende produksjonsleder", "Aleksandra Ingebretsen"],
     ["Koordinator Teatersmia", "Johanne Setså"],
-    ["Markedsføring, plakat og program", "Håvard Hestetun"],
+    ["Markedsføring, plakat, program og digitale kulisser", "Håvard Hestetun"],
     ["PR", "Morten Hansen"],
+    ["Sponsorer", "Sylvia Møller"],
     // ["Musikalsk ansvarlig", ""],
     // ["Koreografi", ""],
     // ["Lys", ""],
@@ -147,6 +148,13 @@ const PROGRAM = {
     // ["Sminke og hår", ""],
     // ["Inspisient", ""],
   ],
+
+  // ---------- Frivillige ----------
+  // Alle frivillige, éin per linje. "Oppgave: Navn" gir oppgåva til venstre.
+  frivillige: `
+    Markedsføringsteam: Marius Teien Lindseth
+    Markedsføringsteam: Lene Tvedt
+  `,
 
   // ---------- Galleri (valgfritt) ----------
   // Prøvebilder og stemningsbilder i bilder/galleri/

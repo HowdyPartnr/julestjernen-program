@@ -62,7 +62,8 @@
   .prikker li{display:flex;align-items:baseline;gap:6px;padding:5px 0}
   .prikker .v{flex:0 1 auto;font-style:italic}
   .prikker .fyll{flex:1 1 24px;min-width:24px;border-bottom:2px dotted #b7bfd1;transform:translateY(-5px)}
-  .prikker .h{flex:0 1 auto;text-align:right;max-width:62%}
+  .prikker .h{flex:0 0 auto;text-align:right;white-space:nowrap}
+  .prikker .v{min-width:0}
   .prikker li.hit .h{background:#f6e7e7;color:var(--rod);padding:0 4px;margin-right:-4px;border-radius:3px}
 
   /* søk */
@@ -218,6 +219,15 @@
     <dl class="praktisk">${P.praktisk.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`);
 
   if (P.crew?.length) legg("crew", "Bak scenen", `<h2>Bak scenen</h2>${prikkliste(P.crew)}`);
+
+  const friv = linjer(P.frivillige).map(l => {
+    const i = l.indexOf(":");
+    return i > 0 ? [l.slice(0, i).trim(), l.slice(i + 1).trim()] : ["", l];
+  });
+  if (friv.length) legg("frivillige", "Frivillige", `
+    <h2>Frivillige</h2>
+    ${friv.some(r => r[0]) ? prikkliste(friv.filter(r => r[0])) : ""}
+    ${friv.some(r => !r[0]) ? `<ul class="navneliste">${friv.filter(r => !r[0]).map(r => `<li>${esc(r[1])}</li>`).join("")}</ul>` : ""}`);
 
   if (P.galleri?.length) legg("galleri", "Bilder", `
     <h2>Fra prøvene</h2>
