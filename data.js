@@ -136,7 +136,7 @@ const PROGRAM = {
     ["Prosjektkoordinator", "Lasse Friborg"],
     ["Assisterende produksjonsleder", "Aleksandra Ingebretsen"],
     ["Koordinator Teatersmia", "Johanne Setså"],
-    ["Markedsføring, plakat, program og digitale kulisser", "Håvard Hestetun"],
+    ["Salgs- og markedsføringsansvarlig, grafisk", "Håvard Hestetun"],
     ["PR", "Morten Hansen"],
     ["Sponsorer", "Sylvia Møller"],
     // ["Musikalsk ansvarlig", ""],
