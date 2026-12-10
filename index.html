@@ -109,15 +109,12 @@
   .str-l .logo{width:100%;min-height:90px}
   .str-l .logo img{max-height:84px;max-width:70%}
   .str-l .namn{font-size:21px}
-  .str-m .logo{width:calc(50% - 12px);min-height:64px}
-  .str-m .logo img{max-height:56px}
-  .str-m .namn{font-size:19px}
-  .str-s .logo{width:calc(50% - 12px);min-height:48px}
-  .str-s .logo img{max-height:38px;max-width:80%}
-  .str-s .namn{font-size:17px}
-  .str-xs .logo{width:calc(33.3% - 16px);min-height:40px}
-  .str-xs .logo img{max-height:28px}
-  .str-xs .namn{font-size:15px}
+  .str-m .logo{width:100%;min-height:64px}
+  .str-s .logo,.str-xs .logo{width:calc(50% - 12px);min-height:52px}
+  .str-m .logo img,.str-s .logo img,.str-xs .logo img{max-height:80px;max-width:100%}
+  .str-m .namn{font-size:20px}
+  .str-s .namn{font-size:19px}
+  .str-xs .namn{font-size:18px}
   .praktisk{margin:0}
   .praktisk dt{font-style:italic;margin-top:12px}
   .praktisk dd{margin:0}
@@ -153,6 +150,18 @@
 </div>
 
 <script>
+  // Gir logoar i same nivå omtrent lik flate, uansett form.
+  const FLATE = { m: 13000, s: 7000, xs: 4600 }, MAKSH = { m: 84, s: 60, xs: 52 };
+  function tilpass(img) {
+    const niva = img.closest(".niva"); if (!niva) return;
+    const str = [...niva.classList].find(c => c.startsWith("str-"))?.slice(4);
+    if (!FLATE[str] || !img.naturalWidth) return;
+    const forhold = img.naturalWidth / img.naturalHeight;
+    const boks = img.parentElement.clientWidth || 160;
+    let h = Math.sqrt(FLATE[str] / forhold);
+    h = Math.min(h, MAKSH[str], boks / forhold);
+    img.style.height = Math.round(h) + "px"; img.style.width = "auto";
+  }
   function tilTekst(img) {
     const niva = img.closest(".niva"), boks = img.closest(".logo");
     const s = document.createElement("span"); s.textContent = img.dataset.navn;
@@ -259,7 +268,7 @@
     ${P.sponsorer.map(n => {
       const med = n.liste.filter(s => s.logo), utan = n.liste.filter(s => !s.logo);
       return `<div class="niva str-${n.str || "m"}"><h3>${esc(n.niva)}</h3>
-        ${med.length ? `<div class="logoer">${med.map(s => `<div class="logo"><img src="bilder/partnere/${esc(s.logo)}" alt="${esc(s.navn)}" data-navn="${esc(s.navn)}" loading="lazy" onerror="tilTekst(this)"></div>`).join("")}</div>` : ""}
+        ${med.length ? `<div class="logoer">${med.map(s => `<div class="logo"><img src="bilder/partnere/${esc(s.logo)}" alt="${esc(s.navn)}" data-navn="${esc(s.navn)}" loading="lazy" onload="tilpass(this)" onerror="tilTekst(this)"></div>`).join("")}</div>` : ""}
         <p class="namn">${utan.map(s => `<span>${esc(s.navn)}</span>`).join("")}</p>
       </div>`;
     }).join("")}
