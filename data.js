@@ -183,6 +183,7 @@ const PROGRAM = {
       { navn: "Hagan Tannhelse", logo: "" },
     ]},
     { niva: "Takk for varer og premier", liste: [
+      { navn: "Baker Nordby", logo: "baker-nordby.png" },
       { navn: "Myrens", logo: "" },
       { navn: "Kiwi Tøyenhaugen", logo: "" },
       { navn: "Babis", logo: "" },
