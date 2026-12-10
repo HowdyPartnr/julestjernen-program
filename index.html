@@ -100,22 +100,24 @@
   .logoer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 24px}
   .logo{display:grid;place-items:center;text-align:center}
   .logo img{width:auto;max-width:100%;object-fit:contain}
-  .logo span{line-height:1.2}
+  .namn{margin:14px 0 0;text-align:center;line-height:1.5}
+  .namn:empty{display:none}
+  .namn span:not(:last-child)::after{content:" · "}
   .str-xl .logo{width:100%;min-height:120px}
   .str-xl .logo img{max-height:110px;max-width:92%}
-  .str-xl .logo span{font-size:26px}
+  .str-xl .namn{font-size:24px}
   .str-l .logo{width:100%;min-height:90px}
   .str-l .logo img{max-height:84px;max-width:70%}
-  .str-l .logo span{font-size:22px}
+  .str-l .namn{font-size:21px}
   .str-m .logo{width:calc(50% - 12px);min-height:64px}
   .str-m .logo img{max-height:56px}
-  .str-m .logo span{font-size:20px}
+  .str-m .namn{font-size:19px}
   .str-s .logo{width:calc(50% - 12px);min-height:48px}
   .str-s .logo img{max-height:38px;max-width:80%}
-  .str-s .logo span{font-size:17px}
+  .str-s .namn{font-size:17px}
   .str-xs .logo{width:calc(33.3% - 16px);min-height:40px}
   .str-xs .logo img{max-height:28px}
-  .str-xs .logo span{font-size:15px}
+  .str-xs .namn{font-size:15px}
   .praktisk{margin:0}
   .praktisk dt{font-style:italic;margin-top:12px}
   .praktisk dd{margin:0}
@@ -150,6 +152,13 @@
   <img id="lysbilde" alt="">
 </div>
 
+<script>
+  function tilTekst(img) {
+    const niva = img.closest(".niva"), boks = img.closest(".logo");
+    const s = document.createElement("span"); s.textContent = img.dataset.navn;
+    niva.querySelector(".namn").prepend(s); boks.remove();
+  }
+</script>
 <script src="data.js"></script>
 <script>
 (() => {
@@ -247,10 +256,13 @@
 
   if (P.sponsorer?.length) legg("takk", "Takk", `
     <h2>Takk til</h2>
-    ${P.sponsorer.map(n => `<div class="niva str-${n.str || (n.stor ? "xl" : "m")}"><h3>${esc(n.niva)}</h3>
-      <div class="logoer">${n.liste.map(s => `<div class="logo">${s.logo
-        ? `<img src="bilder/partnere/${esc(s.logo)}" alt="${esc(s.navn)}" loading="lazy" onerror="this.outerHTML='<span>${esc(s.navn).replace(/'/g,"&#39;")}</span>'">`
-        : `<span>${esc(s.navn)}</span>`}</div>`).join("")}</div></div>`).join("")}
+    ${P.sponsorer.map(n => {
+      const med = n.liste.filter(s => s.logo), utan = n.liste.filter(s => !s.logo);
+      return `<div class="niva str-${n.str || "m"}"><h3>${esc(n.niva)}</h3>
+        ${med.length ? `<div class="logoer">${med.map(s => `<div class="logo"><img src="bilder/partnere/${esc(s.logo)}" alt="${esc(s.navn)}" data-navn="${esc(s.navn)}" loading="lazy" onerror="tilTekst(this)"></div>`).join("")}</div>` : ""}
+        <p class="namn">${utan.map(s => `<span>${esc(s.navn)}</span>`).join("")}</p>
+      </div>`;
+    }).join("")}
     ${P.takk ? `<p class="takk">${esc(P.takk)}</p>` : ""}
     ${P.fasteSponsorer ? `<div class="faste"><h3>Våre faste sponsorer og samarbeidspartnere</h3><p>${esc(P.fasteSponsorer)}</p></div>` : ""}
     ${P.medlemAv ? `<div class="faste"><h3>Nittedal Teater er medlem av</h3><p>${esc(P.medlemAv)}</p></div>` : ""}`);
