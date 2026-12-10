@@ -163,7 +163,7 @@ const PROGRAM = {
   ],
 
   // ---------- Sponsorer ----------
-  // logo: filnavn i bilder/sponsorer/ (PNG med gjennomsiktig bakgrunn).
+  // logo: filnavn i bilder/partnere/ (PNG med gjennomsiktig bakgrunn).
   // Tom logo eller manglande fil = navnet kjem som tekst.
   sponsorer: [
     { niva: "Hovedsamarbeidspartner", stor: true, liste: [

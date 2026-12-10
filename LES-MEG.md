@@ -14,7 +14,7 @@ Digitalt program som publikum åpner på mobilen via QR-kode. Hostes på Vercel.
 │   ├── logo.png      Hovedlogoen (ikkje i bruk på sida enno)
 │   ├── nt-logo.png   Narren nederst på sida
 │   ├── grupper/      Gruppebildene etter scenegrupper (kongefamilien.jpg, hoffet.jpg, nissene.jpg osv.)
-│   ├── sponsorer/    Logoer, PNG med gjennomsiktig bakgrunn
+│   ├── partnere/     Sponsorlogoer (mappa heiter ikkje «sponsorer», for det blokkerer annonseblokkarar)
 │   └── galleri/      Prøvebilder, valgfritt
 ├── qr/               QR-koden havner her
 ├── krymp-bilder.sh   Gjør bildene små nok for mobil
