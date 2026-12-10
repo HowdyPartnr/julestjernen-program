@@ -166,32 +166,33 @@ const PROGRAM = {
   // logo: filnavn i bilder/partnere/ (PNG med gjennomsiktig bakgrunn).
   // Tom logo eller manglande fil = navnet kjem som tekst.
   sponsorer: [
-    { niva: "Hovedsamarbeidspartner", stor: true, liste: [
+    // str = logostorleik etter kor mykje dei har gitt: xl, l, m, s, xs
+    { niva: "Hovedsamarbeidspartner", str: "xl", liste: [
       { navn: "SpareBank 1 Ringerike Hadeland", logo: "sparebank1-rh.png" },
     ]},
-    { niva: "Med støtte fra", liste: [
+    { niva: "Med støtte fra", str: "l", liste: [
       { navn: "SpareBankstiftelsen Jevnaker Lunner Nittedal", logo: "sparebankstiftelsen.jpg" },
     ]},
-    { niva: "Sponsorer", liste: [
+    { niva: "Sponsorer", str: "m", liste: [
       { navn: "Brannsystemer", logo: "brannsystemer.png" },
       { navn: "Alpha Elektro", logo: "AE-BIL.png" },
     ]},
-    { niva: "Julevenner", liste: [
+    { niva: "Julevenner", str: "s", liste: [
       { navn: "Varingen", logo: "Varingen_logo.png" },
-      { navn: "Wright Trafikkskole", logo: "" },
+      { navn: "Wright Trafikkskole", logo: "wright.png" },
       { navn: "Nittedal Begravelsesbyrå", logo: "" },
       { navn: "Hagan Tannhelse", logo: "" },
     ]},
-    { niva: "Takk for varer og premier", liste: [
+    { niva: "Takk for varer og premier", str: "xs", liste: [
       { navn: "Baker Nordby", logo: "baker-nordby.png" },
       { navn: "Myrens", logo: "" },
-      { navn: "Kiwi Tøyenhaugen", logo: "" },
+      { navn: "Kiwi Tøyenhaugen", logo: "kiwi.png" },
       { navn: "Babis", logo: "" },
-      { navn: "Meny Åneby", logo: "" },
-      { navn: "Sport 1", logo: "" },
+      { navn: "Meny Åneby", logo: "meny.png" },
+      { navn: "Sport 1", logo: "sport1.png" },
       { navn: "Normal", logo: "" },
       { navn: "Lille Pernille", logo: "" },
-      { navn: "Interflora", logo: "" },
+      { navn: "Interflora", logo: "interflora.png" },
     ]},
   ],
 

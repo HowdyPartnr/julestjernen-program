@@ -97,13 +97,25 @@
   /* sponsorer */
   .niva{margin:0 0 30px;text-align:center}
   .niva h3{font-style:italic;font-size:22px;margin-bottom:14px}
-  .logoer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 28px}
-  .logo{width:calc(50% - 14px);display:grid;place-items:center;min-height:60px}
-  .logo img{max-height:56px;width:auto;object-fit:contain}
-  .logo span{font-size:19px;line-height:1.2}
-  .niva.stor .logo,.logo:only-child{width:100%}
-  .niva.stor .logo img{max-height:90px}
-  .niva.stor .logo span{font-size:24px}
+  .logoer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 24px}
+  .logo{display:grid;place-items:center;text-align:center}
+  .logo img{width:auto;max-width:100%;object-fit:contain}
+  .logo span{line-height:1.2}
+  .str-xl .logo{width:100%;min-height:120px}
+  .str-xl .logo img{max-height:110px;max-width:92%}
+  .str-xl .logo span{font-size:26px}
+  .str-l .logo{width:100%;min-height:90px}
+  .str-l .logo img{max-height:84px;max-width:70%}
+  .str-l .logo span{font-size:22px}
+  .str-m .logo{width:calc(50% - 12px);min-height:64px}
+  .str-m .logo img{max-height:56px}
+  .str-m .logo span{font-size:20px}
+  .str-s .logo{width:calc(50% - 12px);min-height:48px}
+  .str-s .logo img{max-height:38px;max-width:80%}
+  .str-s .logo span{font-size:17px}
+  .str-xs .logo{width:calc(33.3% - 16px);min-height:40px}
+  .str-xs .logo img{max-height:28px}
+  .str-xs .logo span{font-size:15px}
   .praktisk{margin:0}
   .praktisk dt{font-style:italic;margin-top:12px}
   .praktisk dd{margin:0}
@@ -235,7 +247,7 @@
 
   if (P.sponsorer?.length) legg("takk", "Takk", `
     <h2>Takk til</h2>
-    ${P.sponsorer.map(n => `<div class="niva ${n.stor ? "stor" : ""}"><h3>${esc(n.niva)}</h3>
+    ${P.sponsorer.map(n => `<div class="niva str-${n.str || (n.stor ? "xl" : "m")}"><h3>${esc(n.niva)}</h3>
       <div class="logoer">${n.liste.map(s => `<div class="logo">${s.logo
         ? `<img src="bilder/partnere/${esc(s.logo)}" alt="${esc(s.navn)}" loading="lazy" onerror="this.outerHTML='<span>${esc(s.navn).replace(/'/g,"&#39;")}</span>'">`
         : `<span>${esc(s.navn)}</span>`}</div>`).join("")}</div></div>`).join("")}
