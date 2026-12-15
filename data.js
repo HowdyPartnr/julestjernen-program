@@ -179,7 +179,7 @@ const PROGRAM = {
           ] },
         { gruppe: "Ungdomssmia", spiller: "Dukker, ballerinaer og tinnsoldater", bilder: ["ungdomssmia-dukker.jpg"],
           bildetekst: [
-            "Fra venstre: Nova Olivia Haugen Matvik, Rosalina Breidvik, Louise Weiss, Mathias Bakkeeiet og Elise Hazini.",
+            "Fra venstre: Nova Olivia Haugen Matvik, Rosalina Breidvik, Louise Weiss, Mathias Bakkeeiet, Eline Raustøl Knutsen, Elise Hazini og Vilde Hov Gjørven.",
             "Bak: Sigurd Jøssund Karlsen.",
             "Ikke til stede: Silje Martine Svensbraaten, Lumi Puwit Eriksen, Greta Kancieriute og Hedda Hay.",
           ] },
