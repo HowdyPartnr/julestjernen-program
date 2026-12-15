@@ -144,6 +144,11 @@
   footer p{max-width:480px;margin:0 auto 10px}
   footer a{color:#fff}
 
+  /* snø */
+  #sno{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;display:none}
+  #snoKnapp{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;width:52px;height:52px;border-radius:50%;border:0;background:var(--natt);color:#fff;font-size:26px;line-height:52px;box-shadow:0 6px 20px rgba(0,0,0,.3);cursor:pointer;padding:0}
+  #snoKnapp[aria-pressed="true"]{background:#fff;color:var(--natt);box-shadow:0 0 0 2px var(--natt),0 6px 20px rgba(0,0,0,.3)}
+
   /* lysboks */
   .lysboks{position:fixed;inset:0;background:rgba(8,12,28,.96);z-index:50;display:none;align-items:center;justify-content:center;padding:12px}
   .lysboks.vis{display:flex}
@@ -158,6 +163,9 @@
 <div class="wrap intro" id="intro"></div>
 <main class="wrap" id="innhold"></main>
 <footer id="fot"></footer>
+
+<canvas id="sno" aria-hidden="true"></canvas>
+<button type="button" id="snoKnapp" aria-pressed="false" aria-label="La det snø">❄</button>
 
 <div class="lysboks" id="lysboks" role="dialog" aria-modal="true">
   <button type="button" id="lukk">Lukk</button>
@@ -376,6 +384,45 @@
       });
     });
   }
+
+  // Snø
+  const lerret = $("#sno"), knapp = $("#snoKnapp"), ctx = lerret.getContext("2d");
+  let flak = [], snor = false, ramme = 0, sist = 0;
+  const storleik = () => {
+    const r = window.devicePixelRatio || 1;
+    lerret.width = innerWidth * r; lerret.height = innerHeight * r; ctx.setTransform(r, 0, 0, r, 0, 0);
+  };
+  const nyttFlak = (topp) => ({
+    x: Math.random() * innerWidth, y: topp ? -10 : Math.random() * innerHeight,
+    r: 1.5 + Math.random() * 3, fart: 0.4 + Math.random() * 1.1,
+    vind: Math.random() * Math.PI * 2, sving: 0.3 + Math.random() * 0.7,
+  });
+  const teikn = (tid) => {
+    const dt = Math.min(3, (tid - (sist || tid)) / 16.7); sist = tid;
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    ctx.fillStyle = "rgba(176,196,232,.85)";
+    for (const f of flak) {
+      f.y += f.fart * dt; f.vind += 0.012 * dt; f.x += Math.sin(f.vind) * f.sving * dt;
+      if (f.y > innerHeight + 10) Object.assign(f, nyttFlak(true));
+      if (f.x < -10) f.x = innerWidth + 10; if (f.x > innerWidth + 10) f.x = -10;
+      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ramme = requestAnimationFrame(teikn);
+  };
+  const settSno = (pa) => {
+    snor = pa; knapp.setAttribute("aria-pressed", pa); knapp.setAttribute("aria-label", pa ? "Stopp snøen" : "La det snø");
+    lerret.style.display = pa ? "block" : "none";
+    cancelAnimationFrame(ramme); sist = 0;
+    if (pa) { storleik(); flak = Array.from({ length: Math.round(Math.min(90, innerWidth / 5)) }, () => nyttFlak(false)); ramme = requestAnimationFrame(teikn); }
+    try { localStorage.setItem("rtj-sno", pa ? "1" : "0"); } catch (e) {}
+  };
+  knapp.onclick = () => settSno(!snor);
+  addEventListener("resize", () => snor && storleik());
+  document.addEventListener("visibilitychange", () => {
+    if (!snor) return;
+    if (document.hidden) cancelAnimationFrame(ramme); else { sist = 0; ramme = requestAnimationFrame(teikn); }
+  });
+  try { if (localStorage.getItem("rtj-sno") === "1") settSno(true); } catch (e) {}
 
   // Lysboks
   const lb = $("#lysboks"), lbImg = $("#lysbilde");
