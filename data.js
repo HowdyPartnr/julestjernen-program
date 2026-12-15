@@ -338,7 +338,6 @@ const PROGRAM = {
       liste: [
         ["NT produksjoner", "Reisen til Julestjernen, Da krigen kom til Hakadal, ECHO, #hengdeg, Skyset kulturtun og Mølla Scene"],
         ["Smia", "Teatersmia barne- og ungdomsteater, Det Grenseløse Teateret og Voksensmia"],
-        ["UNG", "WonderLAN"],
       ],
       tekstEtter: [
         "Du finner oss i Mølleparken, Hadelandveien 835, med driftskontor, Mølla Scene og kostymeutleie.",
