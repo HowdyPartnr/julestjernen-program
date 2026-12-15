@@ -306,7 +306,7 @@
     ${P.fasteSponsorer ? `<div class="faste"><h3>Våre faste sponsorer og samarbeidspartnere</h3><p>${esc(P.fasteSponsorer)}</p></div>` : ""}
     ${P.medlemAv ? `<div class="faste"><h3>Nittedal Teater er medlem av</h3><p>${esc(P.medlemAv)}</p></div>` : ""}`);
 
-  const dl = l => !l?.length ? "" : l.every(([k, v]) => (k + v).length <= 34) ? prikkliste(l) : `<dl class="praktisk">${l.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : "";
+  const dl = l => !l?.length ? "" : l.every(([k, v]) => (k + v).length <= 34) ? prikkliste(l) : `<dl class="praktisk">${l.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   const avsnitt = a => (a || []).map(p => `<p>${esc(p)}</p>`).join("");
   const lenkeknappar = l => l?.length ? `<p class="lenker">${l.map(([tx, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(tx)}</a>`).join("")}</p>` : "";
   (P.seksjoner || []).forEach(s => legg(s.id, s.meny || s.tittel, `
