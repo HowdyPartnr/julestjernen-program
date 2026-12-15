@@ -321,9 +321,9 @@ const PROGRAM = {
     {
       id: "kommende", meny: "Neste gang", tittel: "Se oss igjen",
       kort: [
-        { tittel: "Da krigen kom til Hakadal", tid: "6. til 9. mai 2027 kl. 18:30", sted: "Nittedal Bygdesamling / Gamle Hagen Skole",
+        { tittel: "Da krigen kom til Hakadal", tid: "6. til 9. mai 2027 kl. 18:30", sted: "Nittedal Bygdetun",
           tekst: "I 2025 var det 80 år siden frigjøringen, og vi markerte jubileet med et helt nyskrevet lokalhistorisk spel. Fullsatte tribuner og enormt positiv respons fra publikum. Nå spiller vi igjen. Manus og regi: Lene Hagen.",
-          bilde: "bilder/krigen-qr.png", bildetekst: "Skann for programmet",
+          bilde: "bilder/krigen-plakat.jpg", stortBilde: true,
           lenke: "https://www.nittedalteater.no/da-krigen-kom-til-hakadal/", lenketekst: "Les mer og kjøp billetter" },
         { tittel: "#hengdeg", tid: "På turné", sted: "For ungdom fra 8. trinn",
           tekst: "En sterk forestilling om mobbing på nett, selvskading og spiseforstyrrelser. Laget for å skape refleksjon og åpne for samtaler om vanskelige temaer. Spilt over 900 ganger for over 350 000 publikummere siden 2013.",
