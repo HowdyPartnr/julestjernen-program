@@ -77,7 +77,7 @@ const PROGRAM = {
     Røver 2: Emil Haugmark Bjørklund
     Herolden: Fredrik Schatvedt Pedersen
     Barnepiken: Silje Unhjem Fagerholt-Gunnarsen
-    Nordavinden (stemme): Trygve
+    Nordavinden (stemme): Trygve Ramnefjell
   `,
   ensembleRoller: `
     Hoffet: Voksensmia, Prosjektsmia, Ungdomssmia og Det Grenseløse Teateret
