@@ -191,8 +191,7 @@ const PROGRAM = {
   praktisk: [
     ["Forestillinger", "Lørdag 19. og søndag 20. desember, kl. 13:00 og 17:00 begge dager"],
     ["De minste", "Barn under 3 år på fanget kommer gratis inn"],
-    ["Teleslynge", "Sterkest på rad 3 til 6, sete 4 til 22"],
-    ["Rullestol", "Fire plasser på første rad og to på galleriet"],
+    ["Rullestol", "Fire plasser på første rad"],
     ["Ledsager", "Ledsagerbevis godtas, ledsagerbilletten er gratis"],
     // ["Pause", ""],
     // ["Kiosk", ""],
