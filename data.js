@@ -100,9 +100,9 @@ const PROGRAM = {
           ` },
         { gruppe: "Kongefamilien", bilder: ["kongefamilien.jpg"],
           navn: `
+            Kongen: Morten Hansen
             Dronningen: Aleksandra Ingebretsen
             Gulltopp: Aurora Stein Dahle
-            Kongen: Morten Hansen
           ` },
         { gruppe: "Greven & co", bilder: ["greven-og-co.jpg"],
           navn: `
