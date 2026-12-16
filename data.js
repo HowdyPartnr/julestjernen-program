@@ -212,18 +212,23 @@ const PROGRAM = {
     // ["Koreografi", ""],
     ["Lys", "Robin Fergusson Sørlien"],
     ["Lyd", "Svein Friborg"],
-    // ["Scenografi", ""],
-    // ["Kostyme", ""],
+    ["Kulisser", "Bendik Simensen"],
+    ["Rekvisitter", "Silje Unhjem Fagerholt-Gunnarsen"],
+    ["Kostymer", "Helene Myhre"],
     // ["Sminke og hår", ""],
     // ["Inspisient", ""],
   ],
 
   // ---------- Frivillige ----------
-  // Alle frivillige, éin per linje. "Oppgave: Navn" gir oppgåva til venstre.
-  frivillige: `
-    Markedsføringsteam: Marius Teien Lindseth
-    Markedsføringsteam: Lene Tvedt
-  `,
+  // Frå «Foreldregrupper RTJ 2026». Namn skilde med komma.
+  frivillige: [
+    { gruppe: "Kostyme", navn: "Ines Blix, Karoline Granheim Olausson, Silje Urdal Slinning, Stine Fallang, Marie Laupsa, Kathrine Smedshaug, Otilie Norderhaug Gjefsen, Anette Torgersbråten, Kethy Catrine Breidvik, Stine Eriksen, Svanhild Hay, Wahida Khodadady, Ulla Britt Zimmermann, Brita Øvreås, Camilla Kennholt" },
+    { gruppe: "Kulisser og scenografi", navn: "Fredrik Bergseth, Lars Christian Jerijærvi, Linda Edvardsen, Tor Erik Gustavsson, Ingrid Olsen Skøien, Terje Engh Lønøy, Stine Engh Lønøy, Børge Hestdahl, Christopher Nygaard, Ane Sigrid Nygaard, Rolf Syversen, Stefan Kennholt, Torstein Tauno Svendsen, Angela Haug, Ville Katharina Strandbakke, Julie Jacobsen, Stian Sande, Eirik Teien Lindseth, Elin Dybvig" },
+    { gruppe: "Rekvisitter", navn: "Mari Martens Kristoffersen, Carl Patrick Seem, Lotte Horslund Eriksen, Geir Ivar Svensbraaten, Ville Katharina Strandbakke, Cicci Jøssund Karlsen" },
+    { gruppe: "Kafé og velferd", navn: "Kine Lauritzen Maarud, Tonje Haugmark, Kenneth Roger Olsen, Kathinka Madelen Olsen, Lise Grønnerud, Pernille Gunnerud, Kai Lindseth, Camilla Børresen, Marthe Aurmo, Marianne Aukan, Stine Skaug Raastad, Kaja Hov Selseng, Laura Kancieriene, Line Book, Linn Eriksen, Magne Gustavsen, Mona Hanssen, Kine Solli Skaarud, Morten Solli Skaarud, Christian Matvik, Maren Pedersen, Marit Hovde Sønsteby, Monica Flydal" },
+    { gruppe: "Markedsføring", navn: "Lene Matland Tvedt, Ina T. Pettersen, Sylvia Blomberg Møller, Marius Teien Lindseth, Morten Hansen" },
+    { gruppe: "Barnekoordinatorer", navn: "Hege Linn Aukland, Sigbjørn Grimsæth, Karin Jevnehagen Sander, Maren Ødegaard Røste, Gro Reinertsen, John Christian Reinertsen, Linn Dale Avlesen, Amanda Elmine Nilsen, Bård Sigurd Ulimoen" },
+  ],
 
   // ---------- Galleri (valgfritt) ----------
   galleri: [

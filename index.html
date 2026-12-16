@@ -130,6 +130,7 @@
   .lenker a{display:inline-block;margin:6px 14px 0 0}
   .kjelde{font-style:italic;font-size:15px;color:var(--blekk2);margin-top:10px}
   .folg{list-style:none;padding:0;margin:8px 0 0;line-height:2}
+  .friv{margin:0;line-height:1.6}
   .praktisk{margin:0}
   .praktisk dt{font-style:italic;margin-top:12px}
   .praktisk dd{margin:0}
@@ -290,14 +291,12 @@
 
   if (P.crew?.length) legg("crew", "Bak scenen", `<h2>Bak scenen</h2>${prikkliste(P.crew)}`);
 
-  const friv = linjer(P.frivillige).map(l => {
-    const i = l.indexOf(":");
-    return i > 0 ? [l.slice(0, i).trim(), l.slice(i + 1).trim()] : ["", l];
-  });
-  if (friv.length) legg("frivillige", "Frivillige", `
+  const ogListe = l => l.length < 2 ? l.join("") : l.slice(0, -1).join(", ") + " og " + l[l.length - 1];
+  if (Array.isArray(P.frivillige) && P.frivillige.length) legg("frivillige", "Frivillige", `
     <h2>Frivillige</h2>
-    ${friv.some(r => r[0]) ? prikkliste(friv.filter(r => r[0])) : ""}
-    ${friv.some(r => !r[0]) ? `<ul class="navneliste">${friv.filter(r => !r[0]).map(r => `<li>${esc(r[1])}</li>`).join("")}</ul>` : ""}`);
+    <p class="tekst" style="margin-top:-6px">Tusen takk til alle foreldre og frivillige som har stilt opp.</p>
+    ${P.frivillige.map(g => `<h3 class="underh">${esc(g.gruppe)}</h3>
+      <p class="friv">${esc(ogListe(g.navn.split(",").map(s => s.trim()).filter(Boolean)))}</p>`).join("")}`);
 
   if (P.galleri?.length) legg("galleri", "Bilder", `
     <h2>Fra prøvene</h2>
