@@ -106,8 +106,9 @@
   .str-xl .logo{width:100%;min-height:120px}
   .str-xl .logo img{max-height:110px;max-width:92%}
   .str-xl .namn{font-size:24px}
-  .str-l .logo{width:100%;min-height:90px}
-  .str-l .logo img{max-height:84px;max-width:70%}
+  .str-l .logo{width:calc(50% - 12px);min-height:80px}
+  .str-l .logo:only-child{width:100%}
+  .str-l .logo img{max-height:90px;max-width:100%}
   .str-l .namn{font-size:21px}
   .str-m .logo{width:100%;min-height:64px}
   .str-s .logo,.str-xs .logo{width:calc(50% - 12px);min-height:52px}
@@ -175,7 +176,7 @@
 
 <script>
   // Gir logoar i same nivå omtrent lik flate, uansett form.
-  const FLATE = { m: 13000, s: 7000, xs: 4600 }, MAKSH = { m: 84, s: 60, xs: 52 };
+  const FLATE = { l: 15000, m: 13000, s: 7000, xs: 4600 }, MAKSH = { l: 100, m: 84, s: 60, xs: 52 };
   function tilpass(img) {
     const niva = img.closest(".niva"); if (!niva) return;
     const str = [...niva.classList].find(c => c.startsWith("str-"))?.slice(4);

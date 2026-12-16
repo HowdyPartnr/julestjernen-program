@@ -244,11 +244,11 @@ const PROGRAM = {
     ]},
     { niva: "Forestillingen er støttet av", str: "l", liste: [
       { navn: "SpareBankstiftelsen Jevnaker Lunner Nittedal", logo: "sparebankstiftelsen.jpg" },
-      { navn: "Studieforbundet Kultur og Tradisjon", logo: "" },
-      { navn: "Frifond", logo: "" },
-      { navn: "Stiftelsen Damm", logo: "" },
+      { navn: "Studieforbundet Kultur og Tradisjon", logo: "kultur-og-tradisjon.png" },
+      { navn: "Frifond", logo: "frifond.png" },
+      { navn: "Stiftelsen Dam", logo: "stiftelsen-dam.png" },
       { navn: "Akershus Teaterråd", logo: "" },
-      { navn: "Nittedal kommune", logo: "" },
+      { navn: "Nittedal kommune", logo: "nittedal-kommune.png" },
     ]},
     { niva: "Sponsorer", str: "m", liste: [
       { navn: "Brannsystemer", logo: "brannsystemer.png" },
@@ -262,7 +262,7 @@ const PROGRAM = {
     ]},
     { niva: "Takk for varer og premier", str: "xs", liste: [
       { navn: "Baker Nordby", logo: "baker-nordby.png" },
-      { navn: "Myrens", logo: "" },
+      { navn: "Myrens", logo: "myrens.png" },
       { navn: "Kiwi Tøyenhaugen", logo: "kiwi.png" },
       { navn: "Babis Pizza", logo: "babis.png" },
       { navn: "Meny Åneby", logo: "meny.png" },
