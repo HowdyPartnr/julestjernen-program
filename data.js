@@ -214,6 +214,7 @@ const PROGRAM = {
     ["Kulisser", "Bendik Simensen"],
     ["Rekvisitter", "Silje Unhjem Fagerholt-Gunnarsen"],
     ["Kostymer", "Helene Myhre"],
+    ["Scenemester", "Andreas Dahle"],
     // ["Sminke og hår", ""],
     // ["Inspisient", ""],
   ],
