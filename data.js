@@ -134,7 +134,7 @@ const PROGRAM = {
       grupper: [
         { gruppe: "Det Grenseløse Teateret", bilder: ["dgt.jpg"],
           bildetekst: [
-            "Bak f.v.: Camilla Qualben Aukan, Eirik Teien Lindseth, David Sørli, Ingrid Moen Utheim, Marie Melby Grimsbo, Elida Throndsen, Carlos August Trælvik og Malen Robøle.",
+            "Bak f.v.: Camilla Qualben Aukan, David Sørli, Ingrid Moen Utheim, Marie Melby Grimsbo, Elida Throndsen, Carlos August Trælvik og Malen Robøle.",
             "Foran f.v.: Patrick Sanden Asmyhr, Helene Hatlelid Lind og Egil Laake.",
           ] },
       ],
@@ -144,7 +144,7 @@ const PROGRAM = {
       grupper: [
         { gruppe: "Prosjektsmia", bilder: ["prosjektsmia.jpg"],
           bildetekst: [
-            "Bak f.v.: Marie Aurmo Ødegaard, Kathrine Smedshaug, Otilie Gjefsen, Marius Teien Lindseth, Trine Terese Børresen, Anna Ellisif Kittelsen, Thea Celine Skaug og Aurora Nyhuus.",
+            "Bak f.v.: Marie Aurmo Ødegaard, Kathrine Smedshaug, Otilie Gjefsen, Trine Terese Børresen, Anna Ellisif Kittelsen, Thea Celine Skaug og Aurora Nyhuus.",
             "Foran f.v.: Julia Kennholt og Emil Haugmark Bjørklund.",
           ] },
         { gruppe: "Voksensmia", bilder: ["voksensmia.jpg"],
@@ -222,7 +222,7 @@ const PROGRAM = {
   // ---------- Frivillige ----------
   // Frå «Foreldregrupper RTJ 2026». Namn skilde med komma.
   frivillige: [
-    { gruppe: "Kostyme", navn: "Ines Blix, Karoline Granheim Olausson, Silje Urdal Slinning, Stine Fallang, Marie Laupsa, Kathrine Smedshaug, Otilie Norderhaug Gjefsen, Anette Torgersbråten, Kethy Catrine Breidvik, Stine Eriksen, Svanhild Hay, Wahida Khodadady, Ulla Britt Zimmermann, Brita Øvreås, Camilla Kennholt" },
+    { gruppe: "Kostyme", navn: "Ines Blix, Karoline Granheim Olausson, Silje Urdal Slinning, Stine Fallang, Marie Laupsa, Anette Torgersbråten, Kethy Catrine Breidvik, Stine Eriksen, Svanhild Hay, Wahida Khodadady, Ulla Britt Zimmermann, Brita Øvreås, Camilla Kennholt" },
     { gruppe: "Kulisser og scenografi", navn: "Fredrik Bergseth, Lars Christian Jerijærvi, Linda Edvardsen, Tor Erik Gustavsson, Ingrid Olsen Skøien, Terje Engh Lønøy, Stine Engh Lønøy, Børge Hestdahl, Christopher Nygaard, Ane Sigrid Nygaard, Rolf Syversen, Stefan Kennholt, Torstein Tauno Svendsen, Angela Haug, Ville Katharina Strandbakke, Julie Jacobsen, Stian Sande, Eirik Teien Lindseth, Elin Dybvig" },
     { gruppe: "Rekvisitter", navn: "Mari Martens Kristoffersen, Carl Patrick Seem, Lotte Horslund Eriksen, Geir Ivar Svensbraaten, Ville Katharina Strandbakke, Cicci Jøssund Karlsen" },
     { gruppe: "Kafé og velferd", navn: "Kine Lauritzen Maarud, Tonje Haugmark, Kenneth Roger Olsen, Kathinka Madelen Olsen, Lise Grønnerud, Pernille Gunnerud, Kai Lindseth, Camilla Børresen, Marthe Aurmo, Marianne Aukan, Stine Skaug Raastad, Kaja Hov Selseng, Laura Kancieriene, Line Book, Linn Eriksen, Magne Gustavsen, Mona Hanssen, Kine Solli Skaarud, Morten Solli Skaarud, Christian Matvik, Maren Pedersen, Marit Hovde Sønsteby, Monica Flydal" },
