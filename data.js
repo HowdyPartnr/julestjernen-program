@@ -264,7 +264,7 @@ const PROGRAM = {
       { navn: "Baker Nordby", logo: "baker-nordby.png" },
       { navn: "Myrens", logo: "" },
       { navn: "Kiwi Tøyenhaugen", logo: "kiwi.png" },
-      { navn: "Babis", logo: "" },
+      { navn: "Babis Pizza", logo: "babis.png" },
       { navn: "Meny Åneby", logo: "meny.png" },
       { navn: "Sport 1", logo: "sport1.png" },
       { navn: "Normal", logo: "" },
