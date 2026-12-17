@@ -1,0 +1,71 @@
+<!doctype html><html lang="no"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+ @page{size:A4;margin:0}
+ *{box-sizing:border-box}
+ html,body{margin:0;padding:0}
+ body{width:210mm;height:297mm;font-family:"EB Garamond",Georgia,serif;color:#17203a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .ark{width:210mm;height:297mm;display:flex;flex-direction:column;overflow:hidden;position:relative;background:#fbfcfe}
+ .topp{height:78mm;background:radial-gradient(ellipse at 50% 120%,#24397a 0%,#0e1a3d 62%);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#e9edf7;padding-bottom:10mm}
+ .topp img.logo{width:96mm;position:relative;z-index:2}
+ .sno{position:absolute;inset:0;z-index:1}
+ .bue{position:absolute;left:-1mm;width:212mm;bottom:-1px;height:14mm;z-index:3}
+ .nedre{flex:1;display:flex;flex-direction:column;align-items:center;padding:4mm 24mm 0}
+ h1{font-size:64pt;font-style:italic;font-weight:500;margin:0;line-height:1;color:#0e1a3d}
+ .pynt{display:flex;align-items:center;gap:4mm;margin:5mm 0 9mm;color:#9a2b2b}
+ .pynt i{display:block;width:30mm;height:0;border-top:.5mm solid #9a2b2b;opacity:.55}
+ .pynt svg{width:7mm;height:7mm}
+ ul{list-style:none;margin:0;padding:0;width:100%}
+ li{display:flex;align-items:baseline;gap:3mm;padding:3.2mm 0}
+ .v{font-size:25pt;font-style:italic;line-height:1.1}
+ .v small{display:block;font-size:14pt;color:#3c4660;margin-top:.6mm}
+ .fyll{flex:1;min-width:8mm;border-bottom:.7mm dotted #9aa4bd;transform:translateY(-2.2mm)}
+ .h{font-size:25pt;font-weight:500;white-space:nowrap;text-align:right;line-height:1.1}
+ .h small{display:block;font-size:25pt}
+ .bunn{position:absolute;bottom:9mm;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:4mm;font-size:14pt}
+ .bunn img{height:15mm}
+</style></head><body><div class="ark">
+ <div class="topp">
+  <svg class="sno" viewBox="0 0 210 78" preserveAspectRatio="none" id="sno"></svg>
+  <img class="logo" src="../bilder/logo-kvit.png" alt="">
+  <svg class="bue" viewBox="0 0 210 14" preserveAspectRatio="none"><path d="M0 14 L0 7 Q105 -6 210 7 L210 14 Z" fill="#fbfcfe"/></svg>
+ </div>
+ <div class="nedre">
+  <h1 id="tittel"></h1>
+  <div class="pynt"><i></i><svg viewBox="-10 -10 20 20"><path d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2 Z" fill="currentColor"/></svg><i></i></div>
+  <ul id="liste"></ul>
+ </div>
+ <div class="bunn"><img src="../bilder/nt-logo.png" alt=""><span>Nittedal Teater</span></div>
+</div>
+<script>
+ const LISTER = {
+  kafe: ["Kafé", [
+   ["Boller/kake", "25,-"],
+   ["Pølser", "35,-"],
+   ["Brus", "45,-"],
+   ["Kaffe/gløgg", "30,-"],
+   ["Solrik", "25,-"],
+   ["Vann", "35,-"],
+   ["Pepperkaker|En full kopp", "15,-"],
+   ["Popcorn", "60,- / 80,-"],
+  ]],
+  snacks: ["Snackkiosk", [
+   ["Lakrislisser", "1 for 30,-|3 for 80,-"],
+   ["Smokker", "35,-"],
+   ["Eventyrsjokolade", "15,-"],
+   ["Brus", "45,-"],
+   ["Vann", "35,-"],
+   ["Popcorn", "60,- / 80,-"],
+   ["Solrik", "25,-"],
+  ]],
+ };
+ const [tittel, rader] = LISTER[new URLSearchParams(location.search).get("liste") || "kafe"];
+ document.title = tittel + ": Reisen til Julestjernen";
+ document.getElementById("tittel").textContent = tittel;
+ const del = (s, tag) => { const [a, b] = s.split("|"); return a + (b ? `<${tag}>${b}</${tag}>` : ""); };
+ document.getElementById("liste").innerHTML = rader.map(([v, h]) =>
+  `<li><span class="v">${del(v, "small")}</span><span class="fyll"></span><span class="h">${del(h, "small")}</span></li>`).join("");
+ let s=11, r=()=>{s=(s*9301+49297)%233280;return s/233280};
+ let h='';for(let i=0;i<95;i++){const x=r()*210,y=r()*70,rad=0.25+r()*0.9;h+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+rad.toFixed(2)+'" fill="#fff" opacity="'+(0.35+r()*0.5).toFixed(2)+'"/>';}
+ document.getElementById('sno').innerHTML=h;
+</script></body></html>
