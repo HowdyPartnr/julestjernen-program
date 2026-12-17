@@ -120,6 +120,9 @@
   .bt{margin-top:10px;font-size:17px;line-height:1.55}
   .bt p{margin:0 0 6px}
   .bt span.hit{color:var(--rod);background:#f6e7e7;border-radius:3px;padding:0 3px}
+  .seklogo{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 0 22px;flex-wrap:wrap}
+  .seklogo img{max-height:110px;max-width:60%;object-fit:contain}
+  .seklogo.n3 img{max-height:78px;max-width:28%}
   .kort{margin:0 0 34px}
   .kort h3{font-size:27px;font-style:italic}
   .kort .meta{font-weight:600;margin:4px 0 8px}
@@ -290,12 +293,16 @@
     <h2>Praktisk</h2>
     <dl class="praktisk">${P.praktisk.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`);
 
-  if (P.crew?.length) legg("crew", "Bak scenen", `<h2>Bak scenen</h2>${prikkliste(P.crew)}`);
+  if (P.crew?.length) {
+    const kort = P.crew.filter(([k, v]) => v.length <= 40), lang = P.crew.filter(([k, v]) => v.length > 40);
+    legg("crew", "Bak scenen", `<h2>Bak scenen</h2>${prikkliste(kort)}
+      ${lang.map(([k, v]) => `<h3 class="underh">${esc(k)}</h3><p class="friv">${esc(v)}</p>`).join("")}`);
+  }
 
   const ogListe = l => l.length < 2 ? l.join("") : l.slice(0, -1).join(", ") + " og " + l[l.length - 1];
   if (Array.isArray(P.frivillige) && P.frivillige.length) legg("frivillige", "Frivillige", `
     <h2>Frivillige</h2>
-    <p class="tekst" style="margin-top:-6px">Tusen takk til alle foreldre og frivillige som har stilt opp.</p>
+    ${P.frivilligeTekst ? `<p class="tekst" style="margin-top:-6px">${esc(P.frivilligeTekst)}</p>` : ""}
     ${P.frivillige.map(g => `<h3 class="underh">${esc(g.gruppe)}</h3>
       <p class="friv">${esc(ogListe(g.navn.split(",").map(s => s.trim()).filter(Boolean)))}</p>`).join("")}`);
 
@@ -321,6 +328,7 @@
   const lenkeknappar = l => l?.length ? `<p class="lenker">${l.map(([tx, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(tx)}</a>`).join("")}</p>` : "";
   (P.seksjoner || []).forEach(s => legg(s.id, s.meny || s.tittel, `
     <h2>${esc(s.tittel)}</h2>
+    ${s.logoer?.length ? `<div class="seklogo n${s.logoer.length}">${s.logoer.map(([f, n]) => `<img src="bilder/logoer/${esc(f)}" alt="${esc(n)}" loading="lazy" onerror="this.remove()">`).join("")}</div>` : ""}
     <div class="tekst">${avsnitt(s.tekst)}</div>
     ${s.undertittel ? `<h3 class="underh">${esc(s.undertittel)}</h3>` : ""}${dl(s.liste)}
     ${s.undertittel2 ? `<h3 class="underh">${esc(s.undertittel2)}</h3>` : ""}${dl(s.liste2)}

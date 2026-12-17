@@ -75,15 +75,18 @@ const PROGRAM = {
     Gulltopp: Aurora Stein Dahle
     Røver 1: Julia Kennholt
     Røver 2: Emil Haugmark Bjørklund
-    Herolden: Fredrik Schatvedt Pedersen
+    Herolden: Stefan Kennholt
     Barnepiken: Silje Unhjem Fagerholt-Gunnarsen
+    Snødronningen: Maiken Storvik
     Nordavinden (stemme): Trygve Ramnefjell
   `,
   ensembleRoller: `
-    Hoffet: Voksensmia, Prosjektsmia, Ungdomssmia og Det Grenseløse Teateret
-    Nisser: Barnesmia 1, Barnesmia 2, Juniorsmia, Prosjektsmia, Ungdomssmia og Voksensmia
-    Levende leker og julegaver: Prosjektsmia, Ungdomssmia og Juniorsmia
-    Snøfnugg: Barnesmia 1 og Barnesmia 2
+    Hoffet: Voksensmia, Prosjektsmia og Det Grenseløse Teateret
+    Skogsnisser: Barnesmia 1 og Juniorsmia
+    Verkstedsnisser: Prosjektsmia
+    Levende leker: Ungdomssmia
+    Snøfnugg: Barnesmia 2
+    Voksne nisser (instruktører): Elyzabeth Wild, Trine Terese Børresen og Mali Hagen Martinsen
   `,
 
   // ---------- 3. Medvirkende: gruppebilder ----------
@@ -132,7 +135,7 @@ const PROGRAM = {
       del: "Det Grenseløse Teateret",
       meny: "DGT",
       grupper: [
-        { gruppe: "Det Grenseløse Teateret", bilder: ["dgt.jpg"],
+        { gruppe: "Det Grenseløse Teateret", spiller: "Hoffet", bilder: ["dgt.jpg"],
           bildetekst: [
             "Bak f.v.: Camilla Qualben Aukan, Eirik Teien Lindseth, David Sørli, Ingrid Moen Utheim, Marie Melby Grimsbo, Elida Throndsen, Carlos August Trælvik og Malen Robøle.",
             "Foran f.v.: Patrick Sanden Asmyhr, Helene Hatlelid Lind og Egil Laake.",
@@ -142,17 +145,17 @@ const PROGRAM = {
     {
       del: "Teatersmia",
       grupper: [
-        { gruppe: "Prosjektsmia", bilder: ["prosjektsmia.jpg"],
+        { gruppe: "Prosjektsmia", spiller: "Hoffet og verkstedsnisser", bilder: ["prosjektsmia.jpg"],
           bildetekst: [
             "Bak f.v.: Marie Aurmo Ødegaard, Kathrine Smedshaug, Otilie Gjefsen, Marius Teien Lindseth, Trine Terese Børresen, Anna Ellisif Kittelsen, Thea Celine Skaug og Aurora Nyhuus.",
             "Foran f.v.: Julia Kennholt og Emil Haugmark Bjørklund.",
           ] },
-        { gruppe: "Voksensmia", bilder: ["voksensmia.jpg"],
+        { gruppe: "Voksensmia", spiller: "Hoffet", bilder: ["voksensmia.jpg"],
           bildetekst: [
             "Fra venstre: Camilla Kennholt, Stefan Kennholt, Silje Unhjem Fagerholt-Gunnarsen og Marianne Qualben Aukan.",
             "Ikke til stede: Sylvia Møller og Ulla Britt Zimmerman.",
           ] },
-        { gruppe: "Barnesmia 1", spiller: "Nisser", bilder: ["barnesmia1.jpg"],
+        { gruppe: "Barnesmia 1", spiller: "Skogsnisser", bilder: ["barnesmia1.jpg"],
           bildetekst: [
             "Rad 4 f.v. (bakerst): Leo Gustavsson-Nyrén, Roland Cobos-Blix, Eline Øvreås Mortensen, Klara Sønsteby Røste og Alma Aukland Grimsæth.",
             "Rad 3 f.v.: Mari Engh, Ada Josefsson-Tvedt og Lilli Idehen-Ohrvik.",
@@ -164,20 +167,20 @@ const PROGRAM = {
             "Fra venstre: Frida Dunderovic Dybvig, Sofie Engh Lønøy, Maja Slinning, Anna Berly Skøien, Casper Solli Skaarud, Hedda Kumlin-Fallang og Tirill Ullimoen.",
             "Ikke til stede: Sigrid Sande.",
           ] },
-        { gruppe: "Juniorsmia", spiller: "Nisser", bilder: ["juniorsmia.jpg"],
+        { gruppe: "Juniorsmia", spiller: "Skogsnisser", bilder: ["juniorsmia.jpg"],
           bildetekst: [
             "Bak f.v.: Ingrid Laupsa, Eline Slinning, Lotta Sørensen, Embla Jacobsen og Linde Marie Myhre Svensson.",
             "Midten f.v.: Dina Marie Brunvoll Hestdahl, Elise Dale Avlesen, Henrikke Markhus, Ragnhild Darell Nymoen, Solveig Aukland Grimsæth, Rigvi Katta og Ingrid Nygaard.",
             "Foran f.v.: Pernille Sienna Olsen, Lily-Josefine Roe og Marie Olivia Skøien.",
             "Ikke til stede: Lykke Emmeline Bentestuen, Mathilde Reinertsen og Yoqri Kifah Fanni.",
           ] },
-        { gruppe: "Ungdomssmia", spiller: "Klovner og bamser", bilder: ["ungdomssmia-klovner.jpg"],
+        { gruppe: "Ungdomssmia", spiller: "Levende leker: klovner og bamser", bilder: ["ungdomssmia-klovner.jpg"],
           bildetekst: [
             "Bak f.v.: Miriam Torgersbråten Gundersen, Alina Marie Sofie Ljungqvist, Celine Linea Pedersen Gjerald og Mina Flydal.",
             "Foran f.v.: Elyzabeth Wild, Hedda Hovde Sønsteby og Martine Buhaug.",
             "Ikke til stede: Selma Eriksen Kristiansen, Tiril Frank, Mathilde Bystøl og Nora Kentar.",
           ] },
-        { gruppe: "Ungdomssmia", spiller: "Dukker, ballerinaer og tinnsoldater", bilder: ["ungdomssmia-dukker.jpg"],
+        { gruppe: "Ungdomssmia", spiller: "Levende leker: dukker, ballerinaer og tinnsoldater", bilder: ["ungdomssmia-dukker.jpg"],
           bildetekst: [
             "Fra venstre: Nova Olivia Haugen Matvik, Rosalina Breidvik, Louise Weiss, Mathias Bakkeeiet, Eline Raustøl Knutsen, Elise Hazini og Vilde Hov Gjørven.",
             "Bak: Sigurd Jøssund Karlsen.",
@@ -200,27 +203,32 @@ const PROGRAM = {
   // ---------- Bak scenen ----------
   // Sjekk at alt stemmer før premiere. Fjern // foran linjene du fyller ut.
   crew: [
-    ["Regi", "Lene Hagen"],
-    ["Prosjektkoordinator", "Lasse Friborg"],
-    ["Assisterende produksjonsleder", "Aleksandra Ingebretsen"],
-    ["Koordinator Teatersmia", "Johanne Setså"],
-    ["Salgs- og markedsføringsansvarlig, grafisk", "Håvard Hestetun"],
-    ["PR", "Morten Hansen"],
-    ["Sponsorer", "Sylvia Møller"],
-    // ["Musikalsk ansvarlig", ""],
-    // ["Koreografi", ""],
-    ["Lys", "Robin Fergusson Sørlien"],
-    ["Lyd", "Svein Friborg"],
-    ["Kulisser", "Bendik Simensen"],
-    ["Rekvisitter", "Silje Unhjem Fagerholt-Gunnarsen"],
-    ["Kostymer", "Helene Myhre"],
+    ["Produsent og arrangør", "Nittedal Teater v/styret"],
+    ["Kunstnerisk leder og regi", "Lene Hagen"],
+    ["Produksjonsleder", "Aleksandra Ingebretsen"],
+    ["Inspisient", "Johanne Setså"],
+    ["Markedsføringsansvarlig og digitale kulisser", "Håvard Hestetun"],
+    ["Spons", "Sylvia Møller"],
+    ["PR og foto", "Morten Hansen"],
     ["Scenemester", "Andreas Dahle"],
-    // ["Sminke og hår", ""],
-    // ["Inspisient", ""],
+    ["Prosjektkoordinator", "Lasse Friborg"],
+    ["Scenograf og kunstnerisk assistent", "Bendik Simensen"],
+    ["Kostymeansvarlig", "Helene Myhre"],
+    ["Rekvisitør", "Silje Unhjem Fagerholt-Gunnarsen"],
+    ["Sminkeansvarlig", "Tuva Hagen Martinsen"],
+    ["Hår og skjegg", "Mina Kraft"],
+    ["Koreograf og danseinstruktør", "Maiken Storvik"],
+    ["Lydtekniker", "Svein Friborg"],
+    ["Lystekniker", "Robin Fergusson Sørlien"],
+    ["Frivillig- og velferdskoordinator", "Monica Vabe"],
+    ["Vaktmester og lageransvarlig", "Joakim Haave"],
+    ["Foto (generalprøven)", "Kathrine Granaasen"],
+    ["Produksjonsassistenter", "Emil B. Haugmark, Trine Terese Børresen, Mali Hagen Martinsen, Camilla Aukan, Julia Kennholt, Andreas Mølnvik, Otilie Gjefsen, Kathrine Smedshaug, Emma B. Hansen og Alida Kathrine Nilsen"],
   ],
 
   // ---------- Frivillige ----------
   // Frå «Foreldregrupper RTJ 2026». Namn skilde med komma.
+  frivilligeTekst: "Engasjerte, kreative og dyktige foresatte og frivillige har lagt ned utallige timer på kulisseverkstedet, bak symaskinen, på handletur, med sminkekoster, på kjøkkenet, backstage, med scenerigging og mye mer. Vi er superheldige som har med oss så mange flinke folk. Dere er 100 % gull.",
   frivillige: [
     { gruppe: "Kostyme", navn: "Ines Blix, Karoline Granheim Olausson, Silje Urdal Slinning, Stine Fallang, Marie Laupsa, Kathrine Smedshaug, Otilie Norderhaug Gjefsen, Anette Torgersbråten, Kethy Catrine Breidvik, Stine Eriksen, Svanhild Hay, Wahida Khodadady, Ulla Britt Zimmermann, Brita Øvreås, Camilla Kennholt" },
     { gruppe: "Kulisser og scenografi", navn: "Fredrik Bergseth, Lars Christian Jerijærvi, Linda Edvardsen, Tor Erik Gustavsson, Ingrid Olsen Skøien, Terje Engh Lønøy, Stine Engh Lønøy, Børge Hestdahl, Christopher Nygaard, Ane Sigrid Nygaard, Rolf Syversen, Stefan Kennholt, Torstein Tauno Svendsen, Angela Haug, Ville Katharina Strandbakke, Julie Jacobsen, Stian Sande, Eirik Teien Lindseth, Elin Dybvig" },
@@ -293,6 +301,7 @@ const PROGRAM = {
     },
     {
       id: "smia", meny: "Smia", tittel: "Bli med i Smia",
+      logoer: [["teatersmia.png", "Teatersmia"], ["dgt.png", "Det Grenseløse Teateret"], ["voksensmia.png", "Voksensmia"]],
       tekst: [
         "Smia er teaterskolen til Nittedal Teater, med Teatersmia barne- og ungdomsteater, Det Grenseløse Teateret og Voksensmia. Vi tilbyr teater- og skuespillerundervisning til alle aldre og funksjonsnivåer, uansett tidligere erfaring.",
         "Vi har ingen ventelister eller opptaksprøve. Hos oss er alle velkommen.",
@@ -333,10 +342,15 @@ const PROGRAM = {
         { tittel: "#hengdeg", tid: "På turné", sted: "For ungdom fra 8. trinn",
           tekst: "En sterk forestilling om mobbing på nett, selvskading og spiseforstyrrelser. Laget for å skape refleksjon og åpne for samtaler om vanskelige temaer. Spilt over 900 ganger for over 350 000 publikummere siden 2013.",
           lenke: "https://www.hengdeg.no", lenketekst: "hengdeg.no" },
+        { tittel: "ECHO", tid: "Høsten 2027", sted: "Nitedal Krudtværkspel",
+          bilde: "bilder/echo-2027.jpg", stortBilde: true },
+        { tittel: "Hakkebakkeskogen", tid: "Sankthansaften 2027", sted: "Skyset Gård",
+          bilde: "bilder/hakkebakke-2027.jpg", stortBilde: true },
       ],
     },
     {
       id: "om-nt", meny: "Om NT", tittel: "Om Nittedal Teater",
+      logoer: [["nittedal-teater.png", "Nittedal Teater"]],
       tekst: [
         "Nittedal Teater er et produksjonsselskap og en teaterorganisasjon kjent for årlige utespel og turnéforestillinger. Vi samarbeider med næringslivet og offentlige etater og produserer alt fra film, musikk, konserter, eventer og teater.",
       ],
@@ -351,6 +365,7 @@ const PROGRAM = {
     },
     {
       id: "wonderlan", meny: "WonderLAN", tittel: "WonderLAN",
+      logoer: [["wonderlan.png", "WonderLAN"]],
       tekst: [
         "Et lavterskeltilbud for gamere. En trygg og inkluderende møteplass etter skoletid og i helgene. Kom og gå som du vil. Her er det plass til alle.",
         "Konsoll, PC, brettspill eller D&D? Du velger. Første besøk er gratis, og medlemskap koster 750 kr i året med forsikring. Ingen aldersgrense, og gratis i alle skoleferier.",
