@@ -222,6 +222,7 @@ const PROGRAM = {
     ["Lystekniker", "Robin Fergusson Sørlien"],
     ["Frivillig- og velferdskoordinator", "Monica Vabe"],
     ["Vaktmester og lageransvarlig", "Joakim Haave"],
+    ["Foto (program)", "Morten Hansen"],
     ["Foto (generalprøven)", "Kathrine Granaasen"],
     ["Produksjonsassistenter", "Emil B. Haugmark, Trine Terese Børresen, Mali Hagen Martinsen, Camilla Aukan, Julia Kennholt, Andreas Mølnvik, Otilie Gjefsen, Kathrine Smedshaug, Emma B. Hansen og Alida Kathrine Nilsen"],
   ],
