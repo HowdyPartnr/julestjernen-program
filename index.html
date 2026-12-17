@@ -207,7 +207,7 @@
   const bilde = (src, alt, extra = "") =>
     `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra} onerror="this.outerHTML='${TOM.replace(/"/g,"&quot;")}'">`;
   const prikkliste = (rader, cls = "") => `<ul class="prikker ${cls}">${rader.map(([v, h]) =>
-    `<li data-navn="${esc(h)}"><span class="v">${esc(v)}</span><span class="fyll"></span><span class="h">${esc(h).replace(/-/g, "\u2011")}</span></li>`).join("")}</ul>`;
+    `<li data-navn="${esc(h)}"><span class="v">${esc(v)}</span><span class="fyll"></span><span class="h">${h.length > 40 ? h.split(/, | og /).map(n => esc(n).replace(/-/g, "\u2011")).join("<br>") : esc(h).replace(/-/g, "\u2011")}</span></li>`).join("")}</ul>`;
 
   document.title = `${P.tittel} ${P.aar}: Program`;
 

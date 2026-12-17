@@ -78,6 +78,7 @@ const PROGRAM = {
     Herolden: Stefan Kennholt
     Barnepiken: Silje Unhjem Fagerholt-Gunnarsen
     Snødronningen: Maiken Storvik
+    Voksne nisser (instruktører): Elyzabeth Wild, Trine Terese Børresen og Mali Hagen Martinsen
     Nordavinden (stemme): Trygve Ramnefjell
   `,
   ensembleRoller: `
@@ -86,7 +87,6 @@ const PROGRAM = {
     Verkstedsnisser: Prosjektsmia
     Levende leker: Ungdomssmia
     Snøfnugg: Barnesmia 2
-    Voksne nisser (instruktører): Elyzabeth Wild, Trine Terese Børresen og Mali Hagen Martinsen
   `,
 
   // ---------- 3. Medvirkende: gruppebilder ----------
