@@ -56,6 +56,7 @@
   h2{font-size:36px;font-style:italic;margin-bottom:18px}
   .tekst p{margin:0 0 14px}
   .signatur{font-style:italic}
+  .sitat{font-style:italic;text-align:center;font-size:1.15em;color:var(--rod);margin:22px 0}
 
   /* rolleliste og crew med prikker */
   .prikker{list-style:none;margin:0;padding:0}
@@ -240,8 +241,8 @@
   const kp = P.kjaerePublikum;
   if (kp?.tekst?.length) legg("kjaere-publikum", kp.tittel, `
     <h2>${esc(kp.tittel)}</h2>
-    <div class="tekst">${kp.tekst.map(p => `<p>${esc(p)}</p>`).join("")}
-    ${kp.signatur ? `<p class="signatur">${esc(kp.signatur)}</p>` : ""}</div>`);
+    <div class="tekst">${kp.tekst.map(p => `<p${p.startsWith("«") ? ' class="sitat"' : ""}>${esc(p)}</p>`).join("")}
+    ${kp.signatur ? `<p class="signatur">${[].concat(kp.signatur).map(esc).join("<br>")}</p>` : ""}</div>`);
 
   if (P.velkommen?.tekst?.length) legg("velkommen", P.velkommen.meny || "Velkommen", `
     <h2>${esc(P.velkommen.tittel)}</h2>

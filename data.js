@@ -36,8 +36,18 @@ const PROGRAM = {
   kjaerePublikum: {
     tittel: "Kjære publikum",
     tekst: [
+      "Velkommen til vår versjon av den kjente og kjære juleklassikeren Reisen til julestjernen.",
+      "Små og store har jobbet nærmest døgnet rundt for å bli klare til premiere, og vi er utrolig stolte av at vi for første gang i vår historie har samlet nesten alle våre skuespillere fra Det Grenseløse Teateret, Teatersmia barne- og ungdomsteater, Voksensmia og Nittedal Teater i én og samme forestilling.",
+      "Vår yngste skuespiller er fem år og går i barnehagen, mens vår eldste har passert 60. Profesjonelle og amatører, erfarne skuespillere og ferske scenetalenter står side om side, forent av skaperglede, spilleglede og kjærligheten til teateret. For nettopp dette er teaterets magi: evnen til å bringe mennesker sammen på tvers av alder, erfaring og bakgrunn.",
+      "Det har gått hele åtte år siden sist vi spilte forestillinger her på Kulturverket Flammen. I disse årene har vi satset stort utendørs med de lokalhistoriske spelene Du skal få en dag i mårå (2024), ECHO: Nitedal Krudtværkspel (2024, 2025) og Da krigen kom til Hakadal (2025, 2026), samt juleforestillingen Jul i Lønneberget på Skyset gård (2023, 2024, 2025). Det føles derfor ekstra spesielt å endelig være tilbake på denne scenen.",
+      "Bak forestillingen ligger utallige timer med arbeid, et enormt engasjement og en fantastisk dugnadsånd. Jeg vil rette en stor og hjertelig takk til alle som, både på og bak scenen, har bidratt til å gjøre denne julefortellingen levende. Både våre faste dedikerte medarbeidere og alle de engasjerte, kreative og dyktige foresatte og frivillige som har lagt ned utallige timer på kulisseverkstedet, bak symaskinen, på handletur, med sminkekoster, på kjøkkenet, backstage, med scenerigging osv. Vi er superheldige som har med oss så mange flinke folk. Dere er 100 % gull.",
+      "Reisen til julestjernen er en fortelling om håp, mot, godhet og kjærlighet. Om å våge å tro på det som synes umulig, og om å finne lyset selv når mørket er som størst.",
+      "Vi håper dere vil la dere fascinere, begeistre og berøre. At dere for en liten stund kan legge hverdagens travelhet til side, senke skuldrene og la dere rive med inn i eventyrets magiske univers.",
+      "For kanskje trenger vi alle, både små og store, å bli minnet på at det finnes litt magi i verden, og at selv den minste stjerne kan lyse opp det største mørket.",
+      "«Alle er en liten stjerne på den store himmelen»",
+      "Velkommen inn i eventyret, og riktig god jul!",
     ],
-    signatur: "Lene Hagen",
+    signatur: ["Varme julehilsener", "Lene Hagen", "Regissør og teatersjef"],
   },
 
   // ---------- Om forestillingen ----------
@@ -343,7 +353,7 @@ const PROGRAM = {
           lenke: "https://www.hengdeg.no", lenketekst: "hengdeg.no" },
         { tittel: "ECHO", tid: "Høsten 2027", sted: "Nitedal Krudtværkspel",
           bilde: "bilder/echo-2027.jpg", stortBilde: true },
-        { tittel: "Hakkebakkeskogen", tid: "Sankthansaften 2027", sted: "Skyset Gård",
+        { tittel: "Hakkebakkeskogen", tid: "Sankthansuken 2027", sted: "Skyset Gård",
           bilde: "bilder/hakkebakke-2027.jpg", stortBilde: true },
       ],
     },
