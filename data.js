@@ -358,17 +358,19 @@ const PROGRAM = {
       ],
     },
     {
-      id: "om-nt", meny: "Om NT", tittel: "Om Nittedal Teater",
+      id: "om-nt", meny: "Om NT", tittel: "Nittedal Teater",
+      slagord: "Kortreist kultur og gode opplevelser",
       logoer: [["nittedal-teater.png", "Nittedal Teater"]],
       tekst: [
-        "Nittedal Teater er et produksjonsselskap og en teaterorganisasjon kjent for årlige utespel og turnéforestillinger. Vi samarbeider med næringslivet og offentlige etater og produserer alt fra film, musikk, konserter, eventer og teater.",
+        "NT er et lokalt teater, kulturarrangør og produsent som jobber med kulturelle, historiske og humanitære prosjekter.",
+        "NT er en stor aktiv og solid kulturarrangør og teaterprodusent som jobber med kulturelle- og humanitære prosjekter lokalt, regionalt og nasjonalt. Vi ble etablert i 1994. Vi har ingen fast ansatte, men opererer som en næringsklynge av konsulenter, frilansere og selvstendig næringsdrivende som sammen jobber med kulturprosjekter som har fokus på en meningsfylt fritid, forebyggende arbeid, psykisk helse, tilhørighet, kortreist kultur og gode opplevelser. Det er stor grad risikovillighet, frivillighet og idealisme og vi jobber med hjertet i hånden i alt vi gjør.",
       ],
       liste: [
         ["NT produksjoner", "Reisen til Julestjernen, Da krigen kom til Hakadal, ECHO, #hengdeg, Skyset kulturtun og Mølla Scene"],
         ["Smia", "Teatersmia barne- og ungdomsteater, Det Grenseløse Teateret og Voksensmia"],
       ],
       tekstEtter: [
-        "Du finner oss i Mølleparken, Hadelandveien 835, med driftskontor, Mølla Scene og kostymeutleie.",
+        "Våre drifts- og avdelingskontorer samt Mølla scene (black box) og kostymeutleie ligger på Mølleparken, Hadelandveien 835.",
       ],
       lenker: [["nittedalteater.no", "https://www.nittedalteater.no"]],
     },

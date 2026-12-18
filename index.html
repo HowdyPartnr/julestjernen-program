@@ -56,6 +56,7 @@
   h2{font-size:36px;font-style:italic;margin-bottom:18px}
   .tekst p{margin:0 0 14px}
   .signatur{font-style:italic}
+  .slagord{font-style:italic;font-size:1.15em;margin:-6px 0 18px;color:var(--rod)}
   .sitat{font-style:italic;text-align:center;font-size:1.15em;color:var(--rod);margin:22px 0}
 
   /* rolleliste og crew med prikker */
@@ -329,6 +330,7 @@
   const lenkeknappar = l => l?.length ? `<p class="lenker">${l.map(([tx, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(tx)}</a>`).join("")}</p>` : "";
   (P.seksjoner || []).forEach(s => legg(s.id, s.meny || s.tittel, `
     <h2>${esc(s.tittel)}</h2>
+    ${s.slagord ? `<p class="slagord">${esc(s.slagord)}</p>` : ""}
     ${s.logoer?.length ? `<div class="seklogo n${s.logoer.length}">${s.logoer.map(([f, n]) => `<img src="bilder/logoer/${esc(f)}" alt="${esc(n)}" loading="lazy" onerror="this.remove()">`).join("")}</div>` : ""}
     <div class="tekst">${avsnitt(s.tekst)}</div>
     ${s.undertittel ? `<h3 class="underh">${esc(s.undertittel)}</h3>` : ""}${dl(s.liste)}
