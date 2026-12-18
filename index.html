@@ -338,7 +338,7 @@
     ${(s.kort || []).map(k => `<article class="kort">
       <h3>${esc(k.tittel)}</h3>
       ${k.tid ? `<div class="meta">${esc(k.tid)}${k.sted ? `<br>${esc(k.sted)}` : ""}</div>` : ""}
-      ${k.tekst ? `<p>${esc(k.tekst)}</p>` : ""}
+      ${k.tekst ? [].concat(k.tekst).map(x => `<p>${esc(x)}</p>`).join("") : ""}
       ${k.bilde ? `<figure${k.stortBilde ? ' class="stor"' : ""}><img src="${esc(k.bilde)}" alt="${esc(k.bildetekst || k.tittel)}" loading="lazy">${k.bildetekst ? `<figcaption>${esc(k.bildetekst)}</figcaption>` : ""}</figure>` : ""}
       ${k.lenke ? `<p class="lenker"><a href="${esc(k.lenke)}" target="_blank" rel="noopener">${esc(k.lenketekst || k.lenke)}</a></p>` : ""}
     </article>`).join("")}
