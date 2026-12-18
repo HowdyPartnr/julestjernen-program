@@ -366,8 +366,9 @@ const PROGRAM = {
         "NT er en stor aktiv og solid kulturarrangør og teaterprodusent som jobber med kulturelle- og humanitære prosjekter lokalt, regionalt og nasjonalt. Vi ble etablert i 1994. Vi har ingen fast ansatte, men opererer som en næringsklynge av konsulenter, frilansere og selvstendig næringsdrivende som sammen jobber med kulturprosjekter som har fokus på en meningsfylt fritid, forebyggende arbeid, psykisk helse, tilhørighet, kortreist kultur og gode opplevelser. Det er stor grad risikovillighet, frivillighet og idealisme og vi jobber med hjertet i hånden i alt vi gjør.",
       ],
       liste: [
-        ["NT produksjoner", "Reisen til Julestjernen, Da krigen kom til Hakadal, ECHO, #hengdeg, Skyset kulturtun og Mølla Scene"],
-        ["Smia", "Teatersmia barne- og ungdomsteater, Det Grenseløse Teateret og Voksensmia"],
+        ["Smia", "Teatersmia barne- og ungdomsteater, Det Grenseløse Teateret, SMIAcrew og Voksensmia"],
+        ["NT produksjoner", "ECHO: Nitedal Krudtværkspel, Da krigen kom til Hakadal, Mølla Scene, Skyset Kulturtun, #hengdeg og NTvent"],
+        ["WonderLAN", "WonderZone, Dungeons & Dragons, WonderLeir / Hackadal, Magic: The Gathering, WonderSquad og Warhammer"],
       ],
       tekstEtter: [
         "Våre drifts- og avdelingskontorer samt Mølla scene (black box) og kostymeutleie ligger på Mølleparken, Hadelandveien 835.",
